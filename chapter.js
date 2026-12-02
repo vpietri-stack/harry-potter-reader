@@ -12,7 +12,7 @@ window.chapter = [
   [
     {"en":"The Dursleys had everything they wanted, but they also had a secret, and their greatest fear was that somebody would discover it.","zh":"德思礼夫妇想要的东西样样都有，可他们也有一个秘密，最怕的就是被人发现。","audio":"./audio/dale/0007.mp3","links":[[0,12,0,5],[17,27,10,14],[33,39,5,8],[41,44,15,16],[50,54,18,19],[61,67,22,24],[79,92,25,27],[102,110,31,32],[117,125,32,34]]},
     {"en":"They didn’t think they could bear it if anyone found out about the Potters.","zh":"要是有人知道波特一家的事，他们觉得自己准受不了。","audio":"./audio/dale/0008.mp3","links":[[5,17,15,17],[23,33,20,23],[37,39,0,2],[40,46,2,4],[47,62,4,6],[63,74,6,10]]},
-    {"en":"Mrs. Potter was Mrs. Dursley’s sister, but they hadn’t met for several years; in fact, Mrs. Dursley pretended she didn’t have a sister, because her sister and her good-for-nothing husband were as unDursleyish as it was possible to be.","zh":"波特夫人是德思礼夫人的妹妹，可她们已经好几年没见了。事实上，德思礼夫人假装自己根本没有妹妹，因为妹妹和她那个没出息的丈夫，跟德思礼家的作风简直是两个极端。","audio":"./audio/dale/0009.mp3","links":[[0,11,0,4],[16,30,5,10],[31,37,11,13],[39,42,14,15],[48,58,22,25],[59,76,19,22],[78,85,26,29],[87,99,30,35],[100,109,35,37],[114,125,39,43],[128,134,43,45],[136,143,46,48],[148,154,48,50],[163,179,54,57],[180,187,58,60],[196,208,61,69],[219,227,72,76]]},
+    {"en":"Mrs. Potter was Mrs. Dursley’s sister, but they hadn’t met for several years; in fact, Mrs. Dursley pretended she didn’t have a sister, because her sister and her good-for-nothing husband were as unDursleyish as it was possible to be.","zh":"波特夫人是德思礼夫人的妹妹，可她们已经好几年没见了。事实上，德思礼夫人假装自己根本没有妹妹，因为妹妹和她那个没出息的丈夫，跟德思礼家的作风简直是两个极端。","audio":"./audio/dale/0009.mp3","links":[[0,11,0,4],[16,30,5,10],[31,37,11,13],[39,42,14,15],[48,58,22,25],[59,76,19,22],[78,85,26,29],[87,99,30,35],[100,109,35,37],[114,125,39,43],[128,134,43,45],[136,143,46,48],[148,154,48,50],[163,179,54,57],[180,187,58,60],[193,233,61,76]]},
     {"en":"The Dursleys shuddered to think what the neighbors would say if the Potters arrived in the street.","zh":"一想到波特一家要是出现在这条街上，邻居们会怎么议论，德思礼夫妇就不寒而栗。","audio":"./audio/dale/0010.mp3","links":[[0,12,26,31],[13,22,32,36],[26,31,0,3],[41,50,17,19],[57,60,23,25],[61,63,7,9],[68,75,3,7],[76,83,9,11],[91,97,12,15]]},
     {"en":"The Dursleys knew that the Potters had a small son, too, but they had never even seen him.","zh":"德思礼一家知道波特一家也有一个小儿子，但他们从未见过他。","audio":"./audio/dale/0011.mp3","links":[[0,12,0,5],[13,17,5,7],[23,34,7,11],[41,50,15,18],[52,55,11,12],[57,60,19,20],[70,85,22,26]]},
     {"en":"This boy was another good reason for keeping the Potters away. He didn’t want Dudley mixing with a child like that.","zh":"这个男孩又给了他一个不与波特一家来往的理由。他不愿让达力和那样的孩子混在一起。","audio":"./audio/dale/0012.mp3","links":[[0,8,0,4],[13,20,4,5],[26,32,19,21],[37,44,10,12],[49,56,12,16],[57,61,16,18],[66,77,23,25],[78,84,26,28],[85,96,34,38],[99,104,32,34],[105,114,29,32]]}
@@ -31,7 +31,7 @@ window.chapter = [
   ],
   [
     {"en":"It was on the corner of the street that he noticed the first sign of something peculiar — a cat reading a map.","zh":"在街角，他注意到了第一个奇怪的迹象——一只猫在读地图。","audio":"./audio/dale/0019.mp3","links":[[14,20,1,3],[43,50,5,8],[55,60,9,12],[61,65,15,17],[79,87,12,14],[92,95,21,22],[96,103,23,24],[106,109,24,26]]},
-    {"en":"For a second, Mr. Dursley didn’t realize what he had seen — and then he jerked his head around to look again.","zh":"一瞬间，德思礼先生没意识到自己看到了什么——然后他猛地转过头再看。","audio":"./audio/dale/0020.mp3","links":[[0,12,0,3],[14,25,4,9],[26,40,9,13],[41,45,18,20],[53,57,15,18],[64,68,22,24],[72,78,25,27],[83,94,27,30],[98,108,30,32]]},
+    {"en":"For a second, Mr. Dursley didn’t realize what he had seen — and then he jerked his head around to look again.","zh":"一瞬间，德思礼先生没意识到自己看到了什么——然后他猛地转过头再看。","audio":"./audio/dale/0020.mp3","links":[[0,12,0,3],[14,25,4,9],[26,40,9,13],[41,57,13,20],[64,68,22,24],[72,78,25,27],[83,94,27,30],[98,108,30,32]]},
     {"en":"There was a tabby cat standing on the corner of Privet Drive, but there wasn’t a map in sight.","zh":"女贞路拐角处有一只虎斑猫，但看不到地图。","audio":"./audio/dale/0021.mp3","links":[[12,21,9,12],[38,44,3,6],[48,60,0,3],[62,65,13,14],[81,84,17,19],[85,93,14,17]]},
     {"en":"What could he have been thinking of?","zh":"他到底在想什么？","audio":"./audio/dale/0022.mp3","links":[[0,4,5,7],[24,35,3,5]]},
     {"en":"It must have been a trick of the light.","zh":"准是光线造成的错觉。","audio":"./audio/dale/0023.mp3","links":[[3,17,0,2],[20,25,7,9],[33,38,2,4]]},
@@ -58,7 +58,7 @@ window.chapter = [
   [
     {"en":"Mr. Dursley always sat with his back to the window in his office on the ninth floor.","zh":"德思礼先生在九楼的办公室里总是背靠窗户坐着。","audio":"./audio/dale/0041.mp3","links":[[0,11,0,5],[12,18,13,15],[19,22,19,21],[32,36,15,17],[44,50,17,19],[58,64,9,12],[72,83,6,8]]},
     {"en":"If he hadn’t, he might have found it harder to concentrate on drills that morning.","zh":"要不是背对着窗户，那天上午他恐怕就没那么容易专心想钻机的事了。","audio":"./audio/dale/0042.mp3","links":[[0,2,0,3],[17,22,14,16],[37,43,17,22],[47,61,22,25],[62,68,25,27],[69,81,9,13]]},
-    {"en":"He didn’t see the owls swooping past in broad daylight, though people down in the street did; they pointed and gazed open-mouthed as owl after owl sped overhead.","zh":"他没有看到猫头鹰在光天化日之下飞过，尽管街上的人们看到了；他们张大嘴指指点点，看着一只又一只猫头鹰从头顶飞过。","audio":"./audio/dale/0043.mp3","links":[[3,13,1,5],[18,22,5,8],[23,36,15,17],[40,54,9,15],[56,62,18,20],[63,69,23,25],[82,88,20,22],[99,106,34,38],[111,116,39,41],[117,129,31,34],[133,146,41,49],[147,151,52,54],[152,160,50,52]]},
+    {"en":"He didn’t see the owls swooping past in broad daylight, though people down in the street did; they pointed and gazed open-mouthed as owl after owl sped overhead.","zh":"他没有看到猫头鹰在光天化日之下俯冲飞过，尽管街上的人们看到了；他们张大嘴指指点点，看着一只又一只猫头鹰从头顶飞速掠过。","audio":"./audio/dale/0043.mp3","links":[[3,13,1,5],[18,22,5,8],[23,36,15,19],[40,54,9,15],[56,62,20,22],[63,69,25,27],[82,88,22,24],[99,106,36,40],[111,116,41,43],[117,129,33,36],[133,146,43,51],[147,160,51,58]]},
     {"en":"Most of them had never seen an owl even at nighttime.","zh":"他们中的大多数人连晚上都没见过猫头鹰。","audio":"./audio/dale/0044.mp3","links":[[0,4,4,7],[17,27,12,15],[31,34,15,18],[35,39,8,9],[43,52,9,11]]},
     {"en":"Mr. Dursley, however, had a perfectly normal, owl-free morning.","zh":"德思礼先生倒是过了个再正常不过的上午，一只猫头鹰也没见着。","audio":"./audio/dale/0045.mp3","links":[[0,11,0,5],[13,20,5,7],[28,44,10,15],[46,54,19,28],[55,62,16,18]]},
     {"en":"He yelled at five different people.","zh":"他对五个不同的人大喊大叫。","audio":"./audio/dale/0046.mp3","links":[[3,12,8,12],[13,17,2,4],[18,27,4,6],[28,34,7,8]]},
@@ -73,18 +73,18 @@ window.chapter = [
     {"en":"It was on his way back past them, clutching a large doughnut in a bag, but he caught a few words of what they were saying.","zh":"回来的路上，他攥着装了个大甜甜圈的纸袋从他们身边经过，却听见了他们说的几句话。","audio":"./audio/dale/0053.mp3","links":[[14,22,0,5],[23,32,19,26],[34,43,7,9],[46,60,12,16],[66,69,17,19],[71,74,27,28],[78,84,28,31],[85,96,35,38],[115,121,33,35]]}
   ],
   [
-    {"en":"“The Potters, that’s right, that’s what I heard —”","zh":"“波特一家，没错，这就是我听到的——”","audio":"./audio/dale/0054.mp3","links":[[5,12,1,5],[14,26,6,8],[42,47,13,16]]}
+    {"en":"“The Potters, that’s right, that’s what I heard —”","zh":"“波特一家，没错，我是这么听说的——”","audio":"./audio/dale/0054.mp3","links":[[5,12,1,5],[14,26,6,8],[28,47,9,16]]}
   ],
   [
     {"en":"“— yes, their son, Harry —”","zh":"“——是的，他们的儿子，哈利——”","audio":"./audio/dale/0055.mp3","links":[[3,6,3,5],[8,17,6,11],[19,24,12,14]]}
   ],
   [
-    {"en":"Mr. Dursley stopped dead.","zh":"德思礼先生停了下来。","audio":"./audio/dale/0056.mp3","links":[[0,11,0,5],[12,24,5,9]]},
+    {"en":"Mr. Dursley stopped dead.","zh":"德思礼先生猛地停住了。","audio":"./audio/dale/0056.mp3","links":[[0,11,0,5],[12,24,5,10]]},
     {"en":"Fear flooded him.","zh":"恐惧淹没了他。","audio":"./audio/dale/0057.mp3","links":[[0,4,0,2],[5,12,2,4]]},
     {"en":"He looked back at the whispers as if he wanted to say something to them, but thought better of it.","zh":"他回头望向传来低语的地方，似乎想对那些人说点什么，可转念又打消了这个念头。","audio":"./audio/dale/0058.mp3","links":[[3,14,1,5],[22,30,5,12],[31,36,13,15],[40,46,15,16],[50,63,20,24],[77,91,29,36]]}
   ],
   [
-    {"en":"He dashed back across the road, hurried up to his office, snapped at his secretary not to disturb him, seized his telephone, and had almost finished dialing his home number when he changed his mind.","zh":"他跑回马路对面，匆匆赶到办公室，厉声叫秘书不要打扰他，抓起电话，刚要拨完家里的电话，就改变了主意。","audio":"./audio/dale/0059.mp3","links":[[3,14,1,3],[15,30,3,7],[32,45,8,12],[50,56,12,15],[58,68,16,19],[73,82,19,21],[83,89,21,23],[90,101,23,26],[103,109,27,29],[114,123,29,31],[133,148,32,34],[149,156,34,36],[161,172,36,41],[181,197,43,48]]},
+    {"en":"He dashed back across the road, hurried up to his office, snapped at his secretary not to disturb him, seized his telephone, and had almost finished dialing his home number when he changed his mind.","zh":"他跑回马路对面，匆匆赶到办公室，厉声叫秘书不要打扰他，抓起电话，差点就拨完了家里的电话号码，就改变了主意。","audio":"./audio/dale/0059.mp3","links":[[3,14,1,3],[15,30,3,7],[32,45,8,12],[50,56,12,15],[58,68,16,19],[73,82,19,21],[83,89,21,23],[90,101,23,26],[103,109,27,29],[114,123,29,31],[133,156,32,38],[161,172,38,45],[181,197,47,52]]},
     {"en":"He put the receiver back down and stroked his mustache, thinking … no, he was being stupid.","zh":"他把听筒放回原位，抚摸着小胡子，心想……不，他太蠢了。","audio":"./audio/dale/0060.mp3","links":[[3,6,4,5],[11,19,2,4],[20,29,5,8],[34,41,9,11],[46,54,12,15],[56,64,16,18],[67,69,20,21],[78,90,23,26]]},
     {"en":"Potter wasn’t such an unusual name.","zh":"波特又不是什么稀罕的姓。","audio":"./audio/dale/0061.mp3","links":[[0,6,0,2],[7,13,2,5],[22,29,7,9],[30,34,10,11]]},
     {"en":"He was sure there were lots of people called Potter who had a son called Harry.","zh":"他敢肯定，有不少姓波特的人，儿子都叫哈利。","audio":"./audio/dale/0062.mp3","links":[[7,11,1,4],[23,30,6,8],[31,37,12,13],[38,51,8,11],[62,65,14,16],[66,78,17,20]]},
@@ -263,14 +263,14 @@ window.chapter = [
     {"en":"He didn’t look at it, but after a moment he spoke to it.","zh":"他没有看它，但过了一会儿他对它说话了。","audio":"./audio/dale/0173.mp3","links":[[3,9,1,3],[10,17,3,4],[22,25,6,7],[26,40,7,12],[44,49,15,18]]}
   ],
   [
-    {"en":"“Fancy seeing you here, Professor McGonagall.”","zh":"“很高兴在这里见到你，麦格教授。”","audio":"./audio/dale/0174.mp3","links":[[1,6,1,4],[7,13,7,9],[18,22,4,7],[24,44,11,15]]}
+    {"en":"“Fancy seeing you here, Professor McGonagall.”","zh":"“真没想到会在这里见到你，麦格教授。”","audio":"./audio/dale/0174.mp3","links":[[1,22,1,12],[24,44,13,17]]}
   ],
   [
     {"en":"He turned to smile at the tabby, but it had gone.","zh":"他转身对虎斑猫微笑，但它已经消失了。","audio":"./audio/dale/0175.mp3","links":[[3,9,1,3],[13,18,7,9],[26,31,4,7],[40,48,12,17]]},
-    {"en":"Instead he was smiling at a rather severe-looking woman who was wearing square glasses exactly the shape of the markings the cat had had round its eyes.","zh":"他眼前站着一位神情颇为严肃的女人，戴着一副方框眼镜，形状和刚才猫眼周围的纹路一模一样。","audio":"./audio/dale/0176.mp3","links":[[28,34,9,11],[35,49,11,13],[50,55,14,16],[64,71,17,19],[72,78,21,23],[79,86,23,25],[87,94,38,42],[99,104,26,28],[112,120,36,38],[125,128,31,32],[137,142,33,35],[147,151,23,24]]},
+    {"en":"Instead he was smiling at a rather severe-looking woman who was wearing square glasses exactly the shape of the markings the cat had had round its eyes.","zh":"他反倒正对着一位神情颇为严肃的女人微笑。那女人戴着一副方框眼镜，形状和刚才猫眼周围的纹路一模一样。","audio":"./audio/dale/0176.mp3","links":[[0,7,1,3],[15,25,4,6,17,19],[28,34,10,12],[35,49,12,14],[50,55,15,17],[64,71,23,25],[72,78,27,29],[79,86,29,31],[87,94,44,48],[99,104,32,34],[112,120,42,44],[125,128,37,38],[137,142,39,41],[147,151,29,30]]},
     {"en":"She, too, was wearing a cloak, an emerald one.","zh":"她也穿着一件斗篷，翠绿的斗篷。","audio":"./audio/dale/0177.mp3","links":[[5,8,1,2],[14,21,2,4],[24,29,6,8],[34,41,9,11]]},
     {"en":"Her black hair was drawn into a tight bun.","zh":"她的黑发紧紧挽成一个发髻。","audio":"./audio/dale/0178.mp3","links":[[4,9,2,3],[10,14,3,4],[19,29,6,8],[32,37,4,6],[38,41,10,12]]},
-    {"en":"She looked distinctly ruffled.","zh":"她显然正皱着眉头。","audio":"./audio/dale/0179.mp3","links":[[11,21,1,3],[22,29,4,8]]}
+    {"en":"She looked distinctly ruffled.","zh":"她明显有些不自在。","audio":"./audio/dale/0179.mp3","links":[[11,29,1,8]]}
   ],
   [
     {"en":"“How did you know it was me?” she asked.","zh":"“你怎么知道是我？”她问道。","audio":"./audio/dale/0180.mp3","links":[[1,4,2,4],[13,17,4,6],[34,39,11,13]]}
@@ -308,7 +308,7 @@ window.chapter = [
   [
     {"en":"“I know that,” said Professor McGonagall irritably.","zh":"“我知道，”麦格教授烦躁地说。","audio":"./audio/dale/0199.mp3","links":[[1,2,1,2],[3,7,2,4],[15,19,13,14],[20,40,6,10],[41,50,10,13]]},
     {"en":"“But that’s no reason to lose our heads.","zh":"“可这也不是忘乎所以的理由。","audio":"./audio/dale/0200.mp3","links":[[1,4,1,2],[12,14,4,6],[15,21,11,13],[25,39,6,10]]},
-    {"en":"People are being downright careless, out on the streets in broad daylight, not even dressed in Muggle clothes, swapping rumors.”","zh":"大家太不小心了，光天化日就在街上散布传言，连麻瓜的衣服都不愿换一件。”","audio":"./audio/dale/0201.mp3","links":[[0,6,0,2],[17,35,2,7],[41,55,13,16],[56,73,8,12],[75,83,21,22],[84,91,30,31],[95,101,22,24],[102,109,25,27],[111,119,16,18],[120,126,18,20]]}
+    {"en":"People are being downright careless, out on the streets in broad daylight, not even dressed in Muggle clothes, swapping rumors.”","zh":"大家太不小心了，光天化日就在街上散布传言，连麻瓜的衣服都没穿。”","audio":"./audio/dale/0201.mp3","links":[[0,6,0,2],[17,35,2,7],[41,55,13,16],[56,73,8,12],[75,109,21,30],[111,119,16,18],[120,126,18,20]]}
   ],
   [
     {"en":"She threw a sharp, sideways glance at Dumbledore here, as though hoping he was going to tell her something, but he didn’t, so she went on.","zh":"她冷不丁朝邓布利多瞥了一眼，仿佛指望他透露些什么。可他没开口，她只好接着说。","audio":"./audio/dale/0202.mp3","links":[[0,3,0,1],[12,17,1,4],[28,34,9,13],[35,48,4,9],[55,64,14,16],[65,71,16,18],[72,74,18,19],[88,92,19,21],[97,106,21,24],[108,111,25,26],[112,114,26,27],[115,121,27,30],[126,129,31,32],[130,137,34,37]]},
@@ -382,12 +382,12 @@ window.chapter = [
     {"en":"“I know … I know …” he said heavily.","zh":"“我知道……我知道……”他沉重地说。","audio":"./audio/dale/0240.mp3","links":[[1,2,1,2],[3,7,2,4],[10,11,6,7],[12,16,7,9],[20,22,12,13],[23,27,16,17],[28,35,13,16]]}
   ],
   [
-    {"en":"Professor McGonagall’s voice trembled as she went on.","zh":"麦格教授的声音有些颤抖。","audio":"./audio/dale/0241.mp3","links":[[0,20,0,4],[23,28,5,7],[29,37,9,11]]},
+    {"en":"Professor McGonagall’s voice trembled as she went on.","zh":"麦格教授的声音有些颤抖。","audio":"./audio/dale/0241.mp3","links":[[0,22,0,4],[23,28,5,7],[29,37,9,11]]},
     {"en":"“That’s not all.","zh":"“这还不是全部。","audio":"./audio/dale/0242.mp3","links":[[8,11,3,5],[12,15,5,7]]},
     {"en":"They’re saying he tried to kill the Potters’ son, Harry.","zh":"他们说他试图杀死波特一家的儿子哈利。","audio":"./audio/dale/0243.mp3","links":[[8,14,2,3],[18,23,4,6],[27,31,6,8],[36,43,8,10],[45,48,13,15],[50,55,15,17]]},
     {"en":"But — he couldn’t.","zh":"但是——他不能。","audio":"./audio/dale/0244.mp3","links":[[0,3,0,2],[9,17,5,7]]},
     {"en":"He couldn’t kill that little boy.","zh":"他杀不了那个小男孩。","audio":"./audio/dale/0245.mp3","links":[[3,16,1,4],[22,28,6,7],[29,32,7,9]]},
-    {"en":"No one knows why, or how, but they’re saying that when he couldn’t kill Harry Potter, Voldemort’s power somehow broke — and that’s why he’s gone.”","zh":"没人知道为什么，也没人知道是怎么回事。可他们说，伏地魔没能杀死哈利·波特，他的力量不知怎么就消失了，所以他才不见了。”","audio":"./audio/dale/0246.mp3","links":[[0,6,0,2],[7,12,2,4],[13,16,4,7],[21,24,14,18],[38,44,22,23],[58,66,27,29],[67,71,29,31],[72,84,31,36],[86,95,24,27],[98,103,39,41],[104,111,41,45],[112,117,46,49],[124,134,50,52],[140,144,54,57]]}
+    {"en":"No one knows why, or how, but they’re saying that when he couldn’t kill Harry Potter, Voldemort’s power somehow broke — and that’s why he’s gone.”","zh":"没人知道为什么，也没人知道是怎么回事。可他们说，伏地魔没能杀死哈利·波特，他的力量不知怎么就消失了，所以他才不见了。”","audio":"./audio/dale/0246.mp3","links":[[0,6,0,2],[7,12,2,4],[13,16,4,7],[21,24,14,18],[38,44,22,23],[58,66,27,29],[67,71,29,31],[72,84,31,36],[86,97,24,27],[98,103,39,41],[104,111,41,45],[112,117,46,49],[124,134,50,52],[140,144,54,57]]}
   ],
   [
     {"en":"Dumbledore nodded glumly.","zh":"邓布利多神情黯然地点了点头。","audio":"./audio/dale/0247.mp3","links":[[0,10,0,4],[11,17,9,13],[18,24,4,8]]}
@@ -405,8 +405,8 @@ window.chapter = [
     {"en":"Professor McGonagall pulled out a lace handkerchief and dabbed at her eyes beneath her spectacles.","zh":"麦格教授掏出一块蕾丝手帕，擦了擦眼镜下面的眼睛。","audio":"./audio/dale/0253.mp3","links":[[0,20,0,4],[21,31,4,6],[34,38,8,10],[39,51,10,12],[56,65,13,16],[70,74,21,23],[75,82,18,20],[87,97,16,18]]},
     {"en":"Dumbledore gave a great sniff as he took a golden watch from his pocket and examined it.","zh":"邓布利多深吸一口气，从口袋里掏出一只金表看了看。","audio":"./audio/dale/0254.mp3","links":[[0,10,0,4],[18,29,4,9],[36,40,14,16],[43,49,18,19],[50,55,19,20],[65,71,11,13],[76,84,20,23]]},
     {"en":"It was a very odd watch.","zh":"这只表十分古怪。","audio":"./audio/dale/0255.mp3","links":[[9,13,3,5],[14,17,5,7],[18,23,2,3]]},
-    {"en":"It had twelve hands but no numbers; instead, little planets were moving around the edge.","zh":"表上有十二根指针，却没有数字，只有几颗小行星沿着表盘边缘转动。","audio":"./audio/dale/0256.mp3","links":[[7,13,3,5],[14,19,6,8],[24,26,10,12],[27,34,12,14],[45,51,19,20],[52,59,20,22],[65,71,28,30],[72,78,22,24],[83,87,26,28]]},
-    {"en":"It must have made sense to Dumbledore, though, because he put it back in his pocket and said, “Hagrid’s late.","zh":"不过邓布利多一定看得懂。他把表放回口袋，说：“海格迟到了。","audio":"./audio/dale/0257.mp3","links":[[3,7,6,8],[13,23,8,11],[27,37,2,6],[39,45,0,2],[58,61,15,16],[65,69,16,17],[77,83,17,19],[88,92,20,21],[95,101,23,25],[104,108,25,28]]},
+    {"en":"It had twelve hands but no numbers; instead, little planets were moving around the edge.","zh":"表上有十二根指针，却没有数字，只有几颗小星球沿着表盘边缘转动。","audio":"./audio/dale/0256.mp3","links":[[7,13,3,5],[14,19,6,8],[24,26,10,12],[27,34,12,14],[45,59,19,22],[65,71,28,30],[72,78,22,24],[83,87,26,28]]},
+    {"en":"It must have made sense to Dumbledore, though, because he put it back in his pocket and said, “Hagrid’s late.","zh":"不过邓布利多一定看得懂。他把表放回口袋，说：“海格迟到了。","audio":"./audio/dale/0257.mp3","links":[[3,7,6,8],[13,23,8,11],[27,37,2,6],[39,45,0,2],[58,61,15,16],[65,69,16,17],[77,83,17,19],[88,92,20,21],[95,103,23,25],[104,108,25,28]]},
     {"en":"I suppose it was he who told you I’d be here, by the way?”","zh":"对了，想必是他告诉你我会来这里的吧？”","audio":"./audio/dale/0258.mp3","links":[[2,9,3,5],[24,28,7,9],[40,44,13,15],[46,56,0,2]]}
   ],
   [
@@ -438,7 +438,7 @@ window.chapter = [
   ],
   [
     {"en":"“Exactly,” said Dumbledore, looking very seriously over the top of his half-moon glasses.","zh":"“一点儿不错。”邓布利多从半月形眼镜上方望着她，神情格外严肃。","audio":"./audio/dale/0276.mp3","links":[[1,8,1,6],[16,26,8,12],[28,35,20,22],[36,40,26,28],[41,50,28,30],[51,55,18,20],[71,80,13,16],[81,88,16,18]]},
-    {"en":"“It would be enough to turn any boy’s head.","zh":"“这足以让任何小孩得意忘形。","audio":"./audio/dale/0277.mp3","links":[[13,19,2,4],[28,31,5,7],[32,35,7,9]]},
+    {"en":"“It would be enough to turn any boy’s head.","zh":"“这足以让任何小孩得意忘形。","audio":"./audio/dale/0277.mp3","links":[[13,19,2,4],[23,42,4,13]]},
     {"en":"Famous before he can walk and talk!","zh":"他还不会走路、不会说话，就已经出了名！","audio":"./audio/dale/0278.mp3","links":[[0,6,15,18],[21,25,4,6],[30,34,9,11]]},
     {"en":"Famous for something he won’t even remember!","zh":"因他甚至不记得的事情而出名！","audio":"./audio/dale/0279.mp3","links":[[0,6,11,13],[11,20,8,10],[30,34,2,4],[35,43,5,7]]},
     {"en":"Can’t you see how much better off he’ll be, growing up away from all that until he’s ready to take it?”","zh":"你难道看不出，在他准备好接受这一切之前，远离这一切，他的生活会好得多吗？”","audio":"./audio/dale/0280.mp3","links":[[10,13,3,6],[23,33,28,34],[55,64,20,22],[74,79,17,19],[85,90,9,12],[94,98,12,14]]}
@@ -449,7 +449,7 @@ window.chapter = [
     {"en":"She eyed his cloak suddenly as though she thought he might be hiding Harry underneath it.","zh":"她忽然盯着他的斗篷看了看，仿佛怀疑哈利就藏在下面。","audio":"./audio/dale/0283.mp3","links":[[4,8,3,5],[13,18,7,9],[19,27,1,3],[28,37,13,15],[42,49,15,17],[62,68,20,21],[69,74,17,19],[75,85,22,24]]}
   ],
   [
-    {"en":"“Hagrid’s bringing him.”","zh":"“海格会把他带来。”","audio":"./audio/dale/0284.mp3","links":[[1,7,1,3],[10,18,6,8]]}
+    {"en":"“Hagrid’s bringing him.”","zh":"“海格会把他带来。”","audio":"./audio/dale/0284.mp3","links":[[1,9,1,3],[10,18,6,8]]}
   ],
   [
     {"en":"“You think it — wise — to trust Hagrid with something as important as this?”","zh":"“这么要紧的事交给海格，你觉得妥当吗？”","audio":"./audio/dale/0285.mp3","links":[[5,10,13,15],[16,20,15,17],[26,31,7,9],[32,38,9,11],[57,66,3,5]]}
@@ -458,7 +458,7 @@ window.chapter = [
     {"en":"“I would trust Hagrid with my life,” said Dumbledore.","zh":"“我的性命都可以托付给海格。”邓布利多说。","audio":"./audio/dale/0286.mp3","links":[[9,14,8,11],[15,21,11,13],[30,34,3,5],[37,41,19,20],[42,52,15,19]]}
   ],
   [
-    {"en":"“Oh, I’m not saying his heart isn’t in the right place,” said Professor McGonagall grudgingly, “but you can’t pretend he’s not careless.","zh":"“哦，我不是说他心眼不好。”麦格教授勉强说道，“可你也不能装作不知道他有多粗心。","audio":"./audio/dale/0287.mp3","links":[[1,3,1,2],[9,19,4,7],[24,29,8,10],[57,61,20,22],[62,82,14,18],[83,93,18,20],[104,109,27,29],[110,117,29,31],[127,135,37,39]]},
+    {"en":"“Oh, I’m not saying his heart isn’t in the right place,” said Professor McGonagall grudgingly, “but you can’t pretend he’s not careless.","zh":"“哦，我不是说他心眼不好。”麦格教授勉强说道，“可你也不能装作不知道他有多粗心。","audio":"./audio/dale/0287.mp3","links":[[1,3,1,2],[9,19,4,7],[20,54,7,12],[57,61,20,22],[62,82,14,18],[83,93,18,20],[104,109,27,29],[110,117,29,31],[127,135,37,39]]},
     {"en":"He does tend to — what was that?”","zh":"他有时就是会——那是什么？”","audio":"./audio/dale/0288.mp3","links":[[8,15,1,6],[18,22,10,12]]}
   ],
   [

@@ -15,7 +15,7 @@ window.chapter2 = [
   ],
   [
     {"en":"Harry woke with a start.","zh":"哈利吓了一跳，猛地醒了过来。","audio":"./audio/dale-ch2/0009.mp3","links":[[0,5,0,2],[6,10,9,13],[11,23,2,6]]},
-    {"en":"His aunt rapped on the door again.","zh":"他姨妈又敲了敲门。","audio":"./audio/dale-ch2/0010.mp3","links":[[4,8,1,3],[9,15,4,7],[23,27,7,8],[28,33,3,4]]}
+    {"en":"His aunt rapped on the door again.","zh":"他姨妈又砰砰地敲了敲门。","audio":"./audio/dale-ch2/0010.mp3","links":[[4,8,1,3],[9,27,4,11],[28,33,3,4]]}
   ],
   [
     {"en":"“Up!” she screeched.","zh":"“起来！”她尖叫道。","audio":"./audio/dale-ch2/0011.mp3","links":[[1,3,1,3],[10,19,6,8]]},
@@ -36,7 +36,7 @@ window.chapter2 = [
   ],
   [
     {"en":"“Well, get a move on, I want you to look after the bacon.","zh":"“那你动作快点儿，我要你去看着培根。","audio":"./audio/dale-ch2/0020.mp3","links":[[1,5,1,2],[13,17,3,5],[24,28,10,11],[36,46,13,15],[51,56,15,17]]},
-    {"en":"And don’t you dare let it burn, I want everything perfect on Duddy’s birthday.”","zh":"你可千万别把它煎糊了，今天是达达的生日，我要样样都十全十美。”","audio":"./audio/dale-ch2/0021.mp3","links":[[14,18,2,4],[26,30,7,9],[34,38,21,22],[39,49,22,24],[50,57,25,29],[61,66,14,16],[69,77,17,19]]}
+    {"en":"And don’t you dare let it burn, I want everything perfect on Duddy’s birthday.”","zh":"你可千万别把它煎糊了，今天是达达的生日，我要样样都十全十美。”","audio":"./audio/dale-ch2/0021.mp3","links":[[14,18,2,4],[26,30,7,9],[34,38,21,22],[39,49,22,24],[50,57,25,29],[61,68,14,16],[69,77,17,19]]}
   ],
   [
     {"en":"Harry groaned.","zh":"哈利呻吟了一声。","audio":"./audio/dale-ch2/0022.mp3","links":[[0,5,0,2],[6,13,2,7]]}
@@ -48,22 +48,22 @@ window.chapter2 = [
     {"en":"“Nothing, nothing …”","zh":"“没什么，没什么……”","audio":"./audio/dale-ch2/0024.mp3","links":[[1,8,1,4],[10,17,5,8]]}
   ],
   [
-    {"en":"Dudley’s birthday — how could he have forgotten?","zh":"达力的生日——他怎么会忘了呢？","audio":"./audio/dale-ch2/0025.mp3","links":[[0,6,0,2],[9,17,3,5],[20,23,8,10],[38,47,11,13]]},
+    {"en":"Dudley’s birthday — how could he have forgotten?","zh":"达力的生日——他怎么会忘了呢？","audio":"./audio/dale-ch2/0025.mp3","links":[[0,8,0,2],[9,17,3,5],[20,23,8,10],[38,47,11,13]]},
     {"en":"Harry got slowly out of bed and started looking for socks.","zh":"哈利慢吞吞地爬下床，开始找袜子。","audio":"./audio/dale-ch2/0026.mp3","links":[[0,5,0,2],[6,9,6,7],[10,16,2,6],[17,23,7,8],[24,27,8,9],[32,39,10,12],[40,51,12,13],[52,57,13,15]]},
     {"en":"He found a pair under his bed and, after pulling a spider off one of them, put them on.","zh":"他在床底下找到一双，从其中一只上揪下一只蜘蛛，然后穿上了袜子。","audio":"./audio/dale-ch2/0027.mp3","links":[[3,8,5,7],[11,15,7,9],[16,21,3,5],[26,29,2,3],[41,48,16,18],[51,57,20,22],[75,86,25,28]]},
     {"en":"Harry was used to spiders, because the cupboard under the stairs was full of them, and that was where he slept.","zh":"哈利对蜘蛛早已习以为常，因为楼梯底下的碗柜里满是蜘蛛，而他平时就睡在那里。","audio":"./audio/dale-ch2/0028.mp3","links":[[0,5,0,2],[10,17,7,11],[18,25,3,5],[39,47,19,21],[48,53,16,18],[58,64,14,16],[69,76,22,24],[105,110,32,33]]}
   ],
   [
     {"en":"When he was dressed he went down the hall into the kitchen.","zh":"他穿好衣服，穿过门厅走进厨房。","audio":"./audio/dale-ch2/0029.mp3","links":[[12,19,1,5],[23,32,6,8],[37,41,8,10],[42,46,10,12],[51,58,12,14]]},
-    {"en":"The table was almost hidden beneath all Dudley’s birthday presents.","zh":"餐桌几乎被达力的所有生日礼物埋得看不见了。","audio":"./audio/dale-ch2/0030.mp3","links":[[4,9,0,2],[14,20,2,4],[21,27,16,19],[36,39,8,10],[40,46,5,7],[49,57,10,12],[58,66,12,14]]},
+    {"en":"The table was almost hidden beneath all Dudley’s birthday presents.","zh":"餐桌几乎被达力的所有生日礼物埋得看不见了。","audio":"./audio/dale-ch2/0030.mp3","links":[[4,9,0,2],[14,20,2,4],[21,27,16,19],[36,39,8,10],[40,48,5,7],[49,57,10,12],[58,66,12,14]]},
     {"en":"It looked as though Dudley had gotten the new computer he wanted, not to mention the second television and the racing bike.","zh":"看样子达力得到了他想要的新电脑，更不用说第二台电视机和那辆赛车自行车了。","audio":"./audio/dale-ch2/0031.mp3","links":[[3,9,0,3],[20,26,3,5],[31,37,5,7],[42,45,12,13],[46,54,13,15],[58,64,9,11],[66,80,16,20],[85,91,20,23],[92,102,23,26],[111,122,29,34]]},
     {"en":"Exactly why Dudley wanted a racing bike was a mystery to Harry, as Dudley was very fat and hated exercise — unless of course it involved punching somebody.","zh":"达力究竟为什么要一辆赛车自行车，对哈利来说一直是个谜，因为达力胖得很，又讨厌运动——当然，除非这运动包括揍人。","audio":"./audio/dale-ch2/0032.mp3","links":[[0,7,2,4],[8,11,4,7],[12,18,0,2],[19,25,7,8],[28,39,10,15],[46,53,25,26],[57,62,17,19],[78,86,31,34],[91,96,36,38],[97,105,38,40],[108,114,45,47],[115,124,42,44],[128,136,50,52],[137,145,52,53],[146,154,53,54]]},
-    {"en":"Dudley’s favorite punching bag was Harry, but he couldn’t often catch him.","zh":"达力最喜欢的沙袋就是哈利，不过他不常抓得到他。","audio":"./audio/dale-ch2/0033.mp3","links":[[0,6,0,2],[9,17,2,6],[18,30,6,8],[35,40,10,12],[58,63,17,18],[64,69,18,21]]},
-    {"en":"Harry didn’t look it, but he was very fast.","zh":"哈利虽然看不出来，但跑得飞快。","audio":"./audio/dale-ch2/0034.mp3","links":[[0,5,0,2],[13,17,4,5],[33,42,10,14]]}
+    {"en":"Dudley’s favorite punching bag was Harry, but he couldn’t often catch him.","zh":"达力最喜欢的沙袋就是哈利，不过他不常抓得到他。","audio":"./audio/dale-ch2/0033.mp3","links":[[0,8,0,2],[9,17,2,6],[18,30,6,8],[35,40,10,12],[58,63,17,18],[64,69,18,21]]},
+    {"en":"Harry didn’t look it, but he was very fast.","zh":"哈利看着不像是能跑那么快的人，但跑得飞快。","audio":"./audio/dale-ch2/0034.mp3","links":[[0,5,0,2],[6,20,2,14],[33,42,16,20]]}
   ],
   [
     {"en":"Perhaps it had something to do with living in a dark cupboard, but Harry had always been small and skinny for his age.","zh":"也许是和住在黑漆漆的碗柜里有关吧，哈利从小就比同龄人瘦小。","audio":"./audio/dale-ch2/0035.mp3","links":[[0,7,0,2],[36,42,4,6],[48,52,6,10],[53,61,10,12],[67,72,17,19],[77,83,19,22],[89,105,26,28],[114,117,23,26]]},
-    {"en":"He looked even smaller and skinnier than he really was because all he had to wear were old clothes of Dudley’s, and Dudley was about four times bigger than he was.","zh":"他看上去比实际还要瘦小，因为他只能穿达力的旧衣服，而达力差不多有他四个那么大。","audio":"./audio/dale-ch2/0036.mp3","links":[[3,9,1,4],[10,14,7,9],[15,35,9,11],[44,50,5,7],[77,81,17,18],[87,98,21,24],[102,108,18,20],[127,132,28,31],[133,143,33,35],[144,150,37,38]]},
+    {"en":"He looked even smaller and skinnier than he really was because all he had to wear were old clothes of Dudley’s, and Dudley was about four times bigger than he was.","zh":"他看上去比实际还要瘦小，因为他只能穿达力的旧衣服，而达力块头差不多是他的四倍。","audio":"./audio/dale-ch2/0036.mp3","links":[[3,9,1,4],[10,14,7,9],[15,35,9,11],[44,50,5,7],[77,81,17,18],[87,98,21,24],[102,110,18,20],[127,132,30,33],[133,150,36,38]]},
     {"en":"Harry had a thin face, knobbly knees, black hair, and bright green eyes.","zh":"哈利长着一张瘦削的脸，膝盖骨突出，一头黑发，还有一双明亮的绿眼睛。","audio":"./audio/dale-ch2/0037.mp3","links":[[0,5,0,2],[12,16,6,9],[17,21,9,10],[23,30,14,16],[31,36,11,14],[38,48,19,21],[54,60,26,29],[61,66,29,30],[67,71,30,32]]},
     {"en":"He wore round glasses held together with a lot of Scotch tape because of all the times Dudley had punched him on the nose.","zh":"他戴着一副圆框眼镜，镜架上缠着许多透明胶带，因为达力一次次照着他的鼻子揍。","audio":"./audio/dale-ch2/0038.mp3","links":[[3,7,1,3],[8,13,5,7],[14,21,7,9],[22,35,13,15],[50,61,17,21],[73,86,26,29],[87,93,24,26],[98,105,35,36],[117,121,33,35]]},
     {"en":"The only thing Harry liked about his own appearance was a very thin scar on his forehead that was shaped like a bolt of lightning.","zh":"哈利对自己外貌唯一满意的地方，就是额头上那道细细的、形状像闪电一样的伤疤。","audio":"./audio/dale-ch2/0039.mp3","links":[[4,8,7,9],[9,14,12,14],[15,20,0,2],[21,26,9,11],[37,40,3,5],[41,51,5,7],[58,67,22,25],[68,72,34,36],[80,88,17,19],[98,109,26,29],[120,129,29,31]]},
@@ -102,7 +102,7 @@ window.chapter2 = [
     {"en":"“That’s two less than last year.”","zh":"“比去年少了两件。”","audio":"./audio/dale-ch2/0056.mp3","links":[[8,11,6,8],[12,16,4,5],[17,21,1,2],[22,31,2,4]]}
   ],
   [
-    {"en":"“Darling, you haven’t counted Auntie Marge’s present, see, it’s here under this big one from Mommy and Daddy.”","zh":"“宝贝儿，你还没算玛姬姑妈的礼物呢，瞧，它就在妈妈和爸爸送的这个大礼物底下。”","audio":"./audio/dale-ch2/0057.mp3","links":[[1,8,1,4],[22,29,8,9],[30,42,9,13],[45,52,14,16],[54,57,18,19],[69,74,35,37],[80,83,32,33],[93,98,23,25],[103,108,26,28]]}
+    {"en":"“Darling, you haven’t counted Auntie Marge’s present, see, it’s here under this big one from Mommy and Daddy.”","zh":"“宝贝儿，你还没算玛姬姑妈的礼物呢，瞧，它就在妈妈和爸爸送的这个大礼物底下。”","audio":"./audio/dale-ch2/0057.mp3","links":[[1,8,1,4],[22,29,8,9],[30,44,9,13],[45,52,14,16],[54,57,18,19],[69,74,35,37],[80,83,32,33],[93,98,23,25],[103,108,26,28]]}
   ],
   [
     {"en":"“All right, thirty-seven then,” said Dudley, going red in the face.","zh":"“那好吧，三十七件，”达力说，涨红了脸。","audio":"./audio/dale-ch2/0058.mp3","links":[[1,10,1,4],[12,24,5,9],[32,36,13,14],[37,43,11,13],[45,54,15,18],[62,66,18,19]]},
@@ -135,7 +135,7 @@ window.chapter2 = [
     {"en":"He ruffled Dudley’s hair.","zh":"他揉乱了达力的头发。","audio":"./audio/dale-ch2/0073.mp3","links":[[3,10,1,4],[11,19,4,7],[20,24,7,9]]}
   ],
   [
-    {"en":"At that moment the telephone rang and Aunt Petunia went to answer it while Harry and Uncle Vernon watched Dudley unwrap the racing bike, a video camera, a remote control airplane, sixteen new computer games, and a VCR.","zh":"就在这时，电话铃响了，佩妮姨妈去接电话，哈利和弗农姨父则看着达力拆开礼物：那辆赛车、一台摄像机、一架遥控飞机、十六个新电脑游戏，还有一台录像机。","audio":"./audio/dale-ch2/0074.mp3","links":[[0,14,0,4],[19,28,5,8],[29,33,8,10],[38,50,11,15],[59,65,16,17],[75,80,20,22],[85,97,23,27],[98,105,28,30],[106,112,30,32],[113,119,32,34],[124,135,39,41],[139,151,44,47],[155,169,50,52],[170,178,52,54],[180,187,55,58],[192,206,59,63],[214,217,68,71]]},
+    {"en":"At that moment the telephone rang and Aunt Petunia went to answer it while Harry and Uncle Vernon watched Dudley unwrap the racing bike, a video camera, a remote control airplane, sixteen new computer games, and a VCR.","zh":"就在这时，电话铃响了，佩妮姨妈去接电话，哈利和弗农姨父则看着达力拆开礼物：那辆赛车、一台摄像机、一架遥控飞机、十六个新电脑游戏，还有一台录像机。","audio":"./audio/dale-ch2/0074.mp3","links":[[0,14,0,4],[19,28,5,8],[29,33,8,10],[38,50,11,15],[59,65,16,17],[75,80,20,22],[85,97,23,27],[98,105,28,30],[106,112,30,32],[113,119,32,34],[124,135,39,41],[139,151,44,47],[155,178,50,54],[180,187,55,58],[192,206,59,63],[214,217,68,71]]},
     {"en":"He was ripping the paper off a gold wristwatch when Aunt Petunia came back from the telephone looking both angry and worried.","zh":"他正撕开一块金手表的包装纸，佩妮姨妈接完电话回来了，看上去既生气又发愁。","audio":"./audio/dale-ch2/0075.mp3","links":[[7,14,2,4],[19,24,10,13],[31,46,6,9],[52,64,14,18],[65,74,22,25],[84,93,20,22],[94,101,26,29],[107,112,30,32],[117,124,33,35]]}
   ],
   [
@@ -162,7 +162,7 @@ window.chapter2 = [
     {"en":"“Don’t be silly, Vernon, she hates the boy.”","zh":"“别犯傻了，弗农，她恨死这小子了。”","audio":"./audio/dale-ch2/0088.mp3","links":[[10,15,2,4],[17,23,6,8],[29,34,10,12],[39,42,12,15]]}
   ],
   [
-    {"en":"The Dursleys often spoke about Harry like this, as though he wasn’t there — or rather, as though he was something very nasty that couldn’t understand them, like a slug.","zh":"德思礼夫妇经常这样谈论哈利，仿佛他根本不在场——或者更准确地说，仿佛他是个听不懂人话的讨厌鬼，就像一只鼻涕虫。","audio":"./audio/dale-ch2/0089.mp3","links":[[4,12,0,5],[13,18,5,7],[19,30,9,11],[31,36,11,13],[48,57,14,16],[76,85,24,31],[87,96,32,34],[119,124,43,46],[139,149,37,40],[163,167,51,54]]}
+    {"en":"The Dursleys often spoke about Harry like this, as though he wasn’t there — or rather, as though he was something very nasty that couldn’t understand them, like a slug.","zh":"德思礼夫妇经常这样谈论哈利，仿佛他根本不在场——或者更准确地说，仿佛他是个听不懂人话的讨厌的东西，就像一只鼻涕虫。","audio":"./audio/dale-ch2/0089.mp3","links":[[4,12,0,5],[13,18,5,7],[19,30,9,11],[31,36,11,13],[48,57,14,16],[76,85,24,31],[87,96,32,34],[104,124,43,48],[139,149,37,40],[163,167,53,56]]}
   ],
   [
     {"en":"“What about what’s-her-name, your friend — Yvonne?”","zh":"“那个叫什么来着，你的朋友——伊冯娜呢？”","audio":"./audio/dale-ch2/0090.mp3","links":[[1,11,18,19],[12,27,3,8],[34,40,11,13],[43,49,15,18]]}
@@ -260,7 +260,7 @@ window.chapter2 = [
   ],
   [
     {"en":"Uncle Vernon nearly crashed into the car in front.","zh":"弗农姨父差点儿撞上前面的车。","audio":"./audio/dale-ch2/0136.mp3","links":[[0,12,0,4],[13,19,4,7],[20,32,7,9],[37,40,12,13],[41,49,9,12]]},
-    {"en":"He turned right around in his seat and yelled at Harry, his face like a gigantic beet with a mustache: “MOTORCYCLES DON’T FLY!”","zh":"他在座位上猛地转过身，朝哈利大吼，整张脸涨得像个长了八字胡的大甜菜根：“摩托车不会飞！”","audio":"./audio/dale-ch2/0137.mp3","links":[[3,9,7,10],[30,34,2,4],[39,45,14,16],[49,54,12,14],[60,64,19,20],[72,80,14,15],[81,85,31,34],[93,101,26,29],[104,115,36,39],[122,125,41,42]]}
+    {"en":"He turned right around in his seat and yelled at Harry, his face like a gigantic beet with a mustache: “MOTORCYCLES DON’T FLY!”","zh":"他在座位上整个转过身来，朝哈利大吼，整张脸涨得像个长了八字胡的大甜菜根：“摩托车不会飞！”","audio":"./audio/dale-ch2/0137.mp3","links":[[3,22,5,11],[30,34,2,4],[39,45,15,17],[49,54,13,15],[60,64,20,21],[72,80,15,16],[81,85,32,35],[93,101,27,30],[104,115,37,40],[122,125,42,43]]}
   ],
   [
     {"en":"Dudley and Piers sniggered.","zh":"达力和皮尔斯窃笑起来。","audio":"./audio/dale-ch2/0138.mp3","links":[[0,6,0,2],[11,16,3,6],[17,26,6,8]]}
@@ -303,7 +303,7 @@ window.chapter2 = [
     {"en":"Uncle Vernon tapped on the glass, but the snake didn’t budge.","zh":"弗农姨父敲了敲玻璃，可那条蛇纹丝不动。","audio":"./audio/dale-ch2/0159.mp3","links":[[0,12,0,4],[13,19,4,7],[27,32,7,9],[42,47,13,14],[48,60,14,18]]}
   ],
   [
-    {"en":"“Do it again,” Dudley ordered.","zh":"“再敲一下，”达力命令道。","audio":"./audio/dale-ch2/0160.mp3","links":[[7,12,1,2],[15,21,7,9],[22,29,9,12]]},
+    {"en":"“Do it again,” Dudley ordered.","zh":"“再敲一下，”达力命令道。","audio":"./audio/dale-ch2/0160.mp3","links":[[1,12,1,5],[15,21,7,9],[22,29,9,12]]},
     {"en":"Uncle Vernon rapped the glass smartly with his knuckles, but the snake just snoozed on.","zh":"弗农姨父用指关节清脆地叩击着玻璃，但那条蛇只是继续呼呼大睡。","audio":"./audio/dale-ch2/0161.mp3","links":[[0,12,0,4],[13,19,11,13],[24,29,14,16],[30,37,8,11],[47,55,5,8],[65,70,20,21],[76,86,23,29]]}
   ],
   [
@@ -313,7 +313,7 @@ window.chapter2 = [
   [
     {"en":"Harry moved in front of the tank and looked intently at the snake.","zh":"哈利走到玻璃箱前，专心地看着那条蛇。","audio":"./audio/dale-ch2/0164.mp3","links":[[0,5,0,2],[6,11,2,4],[12,23,7,8],[28,32,4,7],[37,43,12,13],[44,52,9,12],[60,65,16,17]]},
     {"en":"He wouldn’t have been surprised if it had died of boredom itself — no company except stupid people drumming their fingers on the glass trying to disturb it all day long.","zh":"就算它自己闷死了，他也不会觉得奇怪——整天没有半个伴儿，只有些蠢人用手指敲打玻璃，存心打扰它清静。","audio":"./audio/dale-ch2/0165.mp3","links":[[22,31,13,17],[42,46,6,7],[50,57,5,6],[70,77,25,27],[85,98,31,33],[99,107,36,38],[114,121,34,36],[129,134,38,40],[145,152,43,45],[156,168,19,21]]},
-    {"en":"It was worse than having a cupboard as a bedroom, where the only visitor was Aunt Petunia hammering on the door to wake you up; at least he got to visit the rest of the house.","zh":"这比把碗柜当卧室还要惨，碗柜里好歹还有佩妮姨妈上门——砸门把你叫醒；至少他还能去屋里别的地方转转。","audio":"./audio/dale-ch2/0166.mp3","links":[[7,12,10,11],[27,35,3,5],[41,48,6,8],[65,72,23,25],[77,89,19,23],[90,99,27,28],[107,111,24,25],[115,126,29,33],[128,136,34,36],[147,152,39,40],[157,161,42,46],[169,174,40,42]]}
+    {"en":"It was worse than having a cupboard as a bedroom, where the only visitor was Aunt Petunia hammering on the door to wake you up; at least he got to visit the rest of the house.","zh":"这比把碗柜当卧室还要惨，碗柜里唯一的访客就是砸门把你叫醒的佩妮姨妈；至少他还能去屋里别的地方转转。","audio":"./audio/dale-ch2/0166.mp3","links":[[7,12,10,11],[27,35,3,5],[41,48,6,8],[56,72,15,20],[77,89,29,33],[90,111,22,24],[115,126,24,28],[128,136,34,36],[147,152,39,40],[157,161,42,46],[169,174,40,42]]}
   ],
   [
     {"en":"The snake suddenly opened its beady eyes.","zh":"那条蛇突然睁开了它那双珠子般的小眼睛。","audio":"./audio/dale-ch2/0167.mp3","links":[[4,9,2,3],[10,18,3,5],[19,25,5,7],[30,40,11,18]]},
@@ -377,7 +377,7 @@ window.chapter2 = [
     {"en":"What came next happened so fast no one saw how it happened — one second, Piers and Dudley were leaning right up close to the glass, the next, they had leapt back with howls of horror.","zh":"接下来发生的事快得谁都没看清是怎么回事——前一秒，皮尔斯和达力还紧紧贴在玻璃上；下一秒，他们就惊恐地嚎叫着向后跳开。","audio":"./audio/dale-ch2/0197.mp3","links":[[10,14,0,3],[15,23,3,5],[27,31,7,8],[39,42,12,14],[65,71,23,24],[73,78,25,28],[83,89,29,31],[95,102,34,35],[112,120,32,34],[125,130,36,38],[151,161,53,57],[167,172,50,52],[176,182,47,49]]}
   ],
   [
-    {"en":"Harry sat up and gasped; the glass front of the boa constrictor’s tank had vanished.","zh":"哈利坐起身，倒吸了一口凉气；大蟒蛇玻璃箱正面的那块玻璃竟然消失了。","audio":"./audio/dale-ch2/0198.mp3","links":[[0,5,0,2],[6,12,2,5],[17,23,6,13],[29,34,25,27],[48,63,14,17],[66,70,17,20],[75,83,29,31]]},
+    {"en":"Harry sat up and gasped; the glass front of the boa constrictor’s tank had vanished.","zh":"哈利坐起身，倒吸了一口凉气；大蟒蛇玻璃箱正面的那块玻璃竟然消失了。","audio":"./audio/dale-ch2/0198.mp3","links":[[0,5,0,2],[6,12,2,5],[17,23,6,13],[29,34,25,27],[48,65,14,17],[66,70,17,20],[75,83,29,31]]},
     {"en":"The great snake was uncoiling itself rapidly, slithering out onto the floor.","zh":"那条大蛇迅速松开盘卷的身子，滑溜溜地爬到地板上。","audio":"./audio/dale-ch2/0199.mp3","links":[[4,9,2,3],[10,15,3,4],[20,29,6,10],[37,44,4,6],[46,56,14,19],[70,75,20,22]]},
     {"en":"People throughout the reptile house screamed and started running for the exits.","zh":"整个爬行动物馆里的人都尖叫起来，纷纷朝出口跑去。","audio":"./audio/dale-ch2/0200.mp3","links":[[0,6,9,10],[7,17,0,2],[22,35,2,7],[36,44,11,13],[49,56,13,15],[57,64,21,23],[73,78,19,21]]}
   ],
@@ -394,7 +394,7 @@ window.chapter2 = [
   [
     {"en":"The zoo director himself made Aunt Petunia a cup of strong, sweet tea while he apologized over and over again.","zh":"动物园园长亲自给佩妮姨妈泡了一杯又浓又甜的茶，一遍又一遍地道歉。","audio":"./audio/dale-ch2/0205.mp3","links":[[4,7,0,3],[8,16,3,5],[17,24,5,7],[25,29,12,13],[30,42,8,12],[45,48,15,16],[52,58,17,18],[60,65,19,20],[66,69,21,22],[79,89,29,31],[90,103,23,28]]},
     {"en":"Piers and Dudley could only gibber.","zh":"皮尔斯和达力只会吓得语无伦次。","audio":"./audio/dale-ch2/0206.mp3","links":[[0,5,0,3],[10,16,4,6],[23,27,6,7],[28,34,10,14]]},
-    {"en":"As far as Harry had seen, the snake hadn’t done anything except snap playfully at their heels as it passed, but by the time they were all back in Uncle Vernon’s car, Dudley was telling them how it had nearly bitten off his leg, while Piers was swearing it had tried to squeeze him to death.","zh":"就哈利所见，那条蛇除了经过时俏皮地朝他们的脚后跟咬了一口之外，什么也没干；可等他们都回到弗农姨父的车上时，达力却一个劲儿地说那条蛇差点儿咬断他的腿，而皮尔斯则发誓说蛇差点儿把他活活勒死。","audio":"./audio/dale-ch2/0207.mp3","links":[[10,15,1,3],[20,24,3,5],[30,35,8,9],[64,68,24,25],[69,78,14,17],[88,93,21,24],[100,106,11,13],[138,142,42,44],[146,158,44,48],[161,164,49,50],[166,172,53,55],[177,184,61,62],[201,207,65,68],[208,218,68,70],[223,226,72,73],[234,239,75,78],[244,252,79,81],[260,265,83,86],[269,276,90,91],[281,289,91,92]]},
+    {"en":"As far as Harry had seen, the snake hadn’t done anything except snap playfully at their heels as it passed, but by the time they were all back in Uncle Vernon’s car, Dudley was telling them how it had nearly bitten off his leg, while Piers was swearing it had tried to squeeze him to death.","zh":"就哈利所见，那条蛇除了经过时俏皮地朝他们的脚后跟咬了一口之外，什么也没干；可等他们都回到弗农姨父的车上时，达力却一个劲儿地说那条蛇差点儿咬断他的腿，而皮尔斯则发誓说蛇想把他活活勒死。","audio":"./audio/dale-ch2/0207.mp3","links":[[10,15,1,3],[20,24,3,5],[30,35,8,9],[64,68,24,25],[69,78,14,17],[88,93,21,24],[100,106,11,13],[138,142,42,44],[146,160,44,48],[161,164,49,50],[166,172,53,55],[177,184,61,62],[201,207,65,68],[208,218,68,70],[223,226,72,73],[234,239,75,78],[244,252,79,81],[260,289,83,90]]},
     {"en":"But worst of all, for Harry at least, was Piers calming down enough to say, “Harry was talking to it, weren’t you, Harry?”","zh":"但最糟糕的是——至少对哈利来说是这样——皮尔斯终于镇定下来，开口说道：“哈利刚才在跟它说话，对吧，哈利？”","audio":"./audio/dale-ch2/0208.mp3","links":[[4,9,1,4],[22,27,11,13],[28,36,8,10],[42,47,20,23],[48,60,25,29],[71,74,32,34],[77,82,36,38],[87,94,43,45],[115,120,49,51]]}
   ],
   [
@@ -428,6 +428,6 @@ window.chapter2 = [
   ],
   [
     {"en":"At school, Harry had no one.","zh":"在学校里，哈利一个朋友也没有。","audio":"./audio/dale-ch2/0230.mp3","links":[[3,9,1,3],[11,16,5,7],[21,27,7,14]]},
-    {"en":"Everybody knew that Dudley’s gang hated that odd Harry Potter in his baggy old clothes and broken glasses, and nobody liked to disagree with Dudley’s gang.","zh":"人人都知道达力那帮人讨厌穿着宽大旧衣服、戴着破眼镜的怪胎哈利·波特，而谁也不想跟达力那帮人作对。","audio":"./audio/dale-ch2/0231.mp3","links":[[0,9,0,2],[10,14,3,5],[20,26,5,7],[29,33,7,10],[34,39,10,12],[45,48,26,28],[49,61,28,33],[69,74,14,16],[75,78,16,17],[79,86,17,19],[91,97,22,23],[98,105,23,25],[111,117,35,38],[127,135,45,47],[141,147,40,42],[150,154,42,45]]}
+    {"en":"Everybody knew that Dudley’s gang hated that odd Harry Potter in his baggy old clothes and broken glasses, and nobody liked to disagree with Dudley’s gang.","zh":"人人都知道达力那帮人讨厌穿着宽大旧衣服、戴着破眼镜的怪胎哈利·波特，而谁也不想跟达力那帮人作对。","audio":"./audio/dale-ch2/0231.mp3","links":[[0,9,0,2],[10,14,3,5],[20,28,5,7],[29,33,7,10],[34,39,10,12],[45,48,26,28],[49,61,28,33],[69,74,14,16],[75,78,16,17],[79,86,17,19],[91,97,22,23],[98,105,23,25],[111,117,35,38],[127,135,45,47],[141,149,40,42],[150,154,42,45]]}
   ]
 ];

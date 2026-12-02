@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'hp-reader-shell-v7';
+const SHELL_CACHE = 'hp-reader-shell-v8';
 const AUDIO_CACHE = 'hp-reader-audio-v1';
 const RUNTIME_CACHE = 'hp-reader-runtime-v1';
 const ACTIVE_CACHES = new Set([SHELL_CACHE, AUDIO_CACHE, RUNTIME_CACHE]);
@@ -7,13 +7,13 @@ const SHELL_ASSETS = [
   './',
   './index.html',
   './reader.css?v=12',
-  './chapter.js?v=4',
-  './chapter2.js?v=1',
-  './chapter3.js?v=1',
+  './chapter.js?v=5',
+  './chapter2.js?v=2',
+  './chapter3.js?v=2',
   './chapter4.js?v=1',
-  './sentence-parts.js?v=7',
-  './sentence-parts2.js?v=1',
-  './sentence-parts3.js?v=1',
+  './sentence-parts.js?v=8',
+  './sentence-parts2.js?v=2',
+  './sentence-parts3.js?v=2',
   './sentence-parts4.js?v=1',
   './reader.js?v=13',
   './notes_speech.js?v=11',
@@ -40,6 +40,99 @@ const SHELL_ASSETS = [
   './icons/icon-192.png',
   './icons/apple-touch-icon.png',
 ];
+
+// Version repaired clips individually so other downloaded audio remains available.
+const REVISED_AUDIO = new Set([
+  'audio/dale-ch2/0008.mp3',
+  'audio/dale-ch2/0066.mp3',
+  'audio/dale-ch2/0089.mp3',
+  'audio/dale-ch2/0091.mp3',
+  'audio/dale-ch2/0124.mp3',
+  'audio/dale-ch2/0125.mp3',
+  'audio/dale-ch2/0126.mp3',
+  'audio/dale-ch2/0168.mp3',
+  'audio/dale-ch3/0007.mp3',
+  'audio/dale-ch3/0059.mp3',
+  'audio/dale-ch3/0097.mp3',
+  'audio/dale-ch3/0119.mp3',
+  'audio/dale-ch3/0161.mp3',
+  'audio/dale/0065.mp3',
+  'audio/dale/0066.mp3',
+  'audio/dale/0073.mp3',
+  'audio/dale/0093.mp3',
+  'audio/dale/0104.mp3',
+  'audio/dale/0176.mp3',
+  'audio/dale/0257.mp3',
+  'audio/dale/0297.mp3',
+  'audio/dale/0306.mp3',
+  'audio/parts-ch2/0046-1.mp3',
+  'audio/parts-ch2/0046-2.mp3',
+  'audio/parts-ch2/0081-1.mp3',
+  'audio/parts-ch2/0081-2.mp3',
+  'audio/parts-ch2/0081-3.mp3',
+  'audio/parts-ch2/0089-3.mp3',
+  'audio/parts-ch2/0117-1.mp3',
+  'audio/parts-ch2/0117-2.mp3',
+  'audio/parts-ch2/0117-3.mp3',
+  'audio/parts-ch2/0124-3.mp3',
+  'audio/parts-ch2/0125-1.mp3',
+  'audio/parts-ch2/0125-2.mp3',
+  'audio/parts-ch2/0126-1.mp3',
+  'audio/parts-ch2/0126-2.mp3',
+  'audio/parts-ch2/0126-3.mp3',
+  'audio/parts-ch2/0147-1.mp3',
+  'audio/parts-ch2/0147-2.mp3',
+  'audio/parts-ch2/0147-3.mp3',
+  'audio/parts-ch2/0201-1.mp3',
+  'audio/parts-ch2/0201-2.mp3',
+  'audio/parts-ch2/0201-3.mp3',
+  'audio/parts-ch3/0007-1.mp3',
+  'audio/parts-ch3/0007-2.mp3',
+  'audio/parts-ch3/0015-1.mp3',
+  'audio/parts-ch3/0015-2.mp3',
+  'audio/parts-ch3/0044-1.mp3',
+  'audio/parts-ch3/0044-2.mp3',
+  'audio/parts-ch3/0044-3.mp3',
+  'audio/parts-ch3/0059-2.mp3',
+  'audio/parts-ch3/0072-1.mp3',
+  'audio/parts-ch3/0072-2.mp3',
+  'audio/parts-ch3/0072-3.mp3',
+  'audio/parts-ch3/0093-1.mp3',
+  'audio/parts-ch3/0093-2.mp3',
+  'audio/parts-ch3/0093-3.mp3',
+  'audio/parts-ch3/0119-1.mp3',
+  'audio/parts-ch3/0119-2.mp3',
+  'audio/parts-ch3/0119-3.mp3',
+  'audio/parts-ch3/0138-1.mp3',
+  'audio/parts-ch3/0138-2.mp3',
+  'audio/parts-ch3/0161-1.mp3',
+  'audio/parts-ch3/0161-2.mp3',
+  'audio/parts-ch3/0176-1.mp3',
+  'audio/parts-ch3/0176-2.mp3',
+  'audio/parts-ch3/0176-3.mp3',
+  'audio/parts-ch3/0277-1.mp3',
+  'audio/parts-ch3/0277-2.mp3',
+  'audio/parts/0039-1.mp3',
+  'audio/parts/0039-2.mp3',
+  'audio/parts/0039-3.mp3',
+  'audio/parts/0073-2.mp3',
+  'audio/parts/0081-1.mp3',
+  'audio/parts/0081-2.mp3',
+  'audio/parts/0081-3.mp3',
+  'audio/parts/0081-4.mp3',
+  'audio/parts/0104-4.mp3',
+  'audio/parts/0176-1.mp3',
+  'audio/parts/0176-2.mp3',
+  'audio/parts/0176-3.mp3',
+  'audio/parts/0214-1.mp3',
+  'audio/parts/0214-2.mp3',
+  'audio/parts/0257-2.mp3',
+  'audio/parts/0267-1.mp3',
+  'audio/parts/0267-2.mp3',
+  'audio/parts/0267-3.mp3',
+  'audio/parts/0306-2.mp3',
+]);
+const AUDIO_REVISION = '2026-12-03';
 
 const inFlightAudio = new Set();
 
@@ -130,15 +223,17 @@ function cacheAudioInBackground(cleanUrl) {
     });
 }
 
-function handleAudioRequest(event, cleanUrl) {
+function handleAudioRequest(event, mediaUrl) {
   const rangeHeader = event.request.headers.get('range');
   return caches.open(AUDIO_CACHE).then((cache) =>
-    cache.match(cleanUrl).then((cached) => {
+    cache.match(mediaUrl).then((cached) => {
       if (cached) {
         return rangeHeader ? buildRangeResponse(cached, rangeHeader) : cached;
       }
-      event.waitUntil(cacheAudioInBackground(cleanUrl));
-      return fetch(event.request);
+      event.waitUntil(cacheAudioInBackground(mediaUrl));
+      return mediaUrl === event.request.url
+        ? fetch(event.request)
+        : fetch(mediaUrl, { headers: event.request.headers });
     })
   );
 }
@@ -198,8 +293,10 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.pathname.includes('/audio/')) {
-    const cleanUrl = url.origin + url.pathname;
-    event.respondWith(handleAudioRequest(event, cleanUrl));
+    const mediaUrl = new URL(url.pathname, url.origin);
+    const relativePath = mediaUrl.href.slice(self.registration.scope.length);
+    if (REVISED_AUDIO.has(relativePath)) mediaUrl.searchParams.set('rev', AUDIO_REVISION);
+    event.respondWith(handleAudioRequest(event, mediaUrl.href));
     return;
   }
 

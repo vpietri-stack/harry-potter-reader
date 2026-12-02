@@ -150,7 +150,7 @@ window.chapter3 = [
     {"en":"Within seconds it was the grayish white of old porridge.","zh":"几秒钟之内，他的脸就变成了隔夜麦片粥那样的灰白色。","audio":"./audio/dale-ch3/0077.mp3","links":[[0,14,0,5],[26,39,21,24],[43,46,13,15],[47,55,15,18]]}
   ],
   [
-    {"en":"“P-P-Petunia!” he gasped.","zh":"“佩……佩……佩妮！”他喘着粗气叫道。","audio":"./audio/dale-ch3/0078.mp3","links":[[1,12,1,9],[18,24,12,18]]}
+    {"en":"“P-P-Petunia!” he gasped.","zh":"“佩……佩……佩妮！”他倒吸一口气说道。","audio":"./audio/dale-ch3/0078.mp3","links":[[1,12,1,9],[18,24,12,19]]}
   ],
   [
     {"en":"Dudley tried to grab the letter to read it, but Uncle Vernon held it high out of his reach.","zh":"达力伸手想把信抢过来看，但弗农姨父把信高高举起，让他够不着。","audio":"./audio/dale-ch3/0079.mp3","links":[[0,6,0,2],[7,12,4,5],[16,20,7,10],[25,31,6,7],[35,39,10,11],[48,60,13,17],[61,65,21,23],[69,73,19,21],[85,90,26,29]]},
@@ -213,7 +213,7 @@ window.chapter3 = [
     {"en":"“But —”","zh":"“可是——”","audio":"./audio/dale-ch3/0106.mp3","links":[[1,4,1,3]]}
   ],
   [
-    {"en":"“I’m not having one in the house, Petunia!","zh":"“我绝不允许家里有这种人，佩妮！","audio":"./audio/dale-ch3/0107.mp3","links":[[5,15,2,6,8,9],[16,19,9,12],[27,32,6,8],[34,41,13,15]]},
+    {"en":"“I’m not having one in the house, Petunia!","zh":"“我绝不允许家里有这种信，佩妮！","audio":"./audio/dale-ch3/0107.mp3","links":[[5,15,2,6,8,9],[16,19,9,12],[27,32,6,8],[34,41,13,15]]},
     {"en":"Didn’t we swear when we took him in we’d stamp out that dangerous nonsense?”","zh":"当初收留他的时候，我们不是发过誓，要把那种危险的荒唐事彻底铲除吗？”","audio":"./audio/dale-ch3/0108.mp3","links":[[10,15,13,16],[16,20,5,8],[24,35,2,5],[41,50,27,31],[56,65,21,24],[66,74,24,27]]}
   ],
   [
@@ -237,7 +237,7 @@ window.chapter3 = [
   ],
   [
     {"en":"“Er — yes, Harry — about this cupboard.","zh":"“呃——是的，哈利——关于这个碗柜。","audio":"./audio/dale-ch3/0118.mp3","links":[[1,3,1,2],[6,9,4,6],[11,16,7,9],[19,24,11,13],[30,38,15,17]]},
-    {"en":"Your aunt and I have been thinking … you’re really getting a bit big for it … we think it might be nice if you moved into Dudley’s second bedroom.”","zh":"你姨妈和我一直在想……你住里面确实长得有点儿太大了……我们觉得，要是你搬进达力的第二间卧室，或许挺不错。”","audio":"./audio/dale-ch3/0119.mp3","links":[[5,9,1,3],[16,34,5,9],[44,50,15,17],[51,58,17,19],[59,64,19,22],[65,68,22,24],[81,86,29,31],[90,95,46,48],[99,103,48,51],[111,121,35,37],[122,130,37,40],[131,145,40,45]]}
+    {"en":"Your aunt and I have been thinking … you’re really getting a bit big for it … we think it might be nice if you moved into Dudley’s second bedroom.”","zh":"你姨妈和我一直在想……你越长越大，那个碗柜快住不下了……我们觉得，要是你搬进达力的第二间卧室，或许挺不错。”","audio":"./audio/dale-ch3/0119.mp3","links":[[5,9,1,3],[16,34,5,9],[37,75,11,26],[81,86,30,32],[90,95,47,49],[99,103,49,52],[111,121,36,38],[122,130,38,41],[131,145,41,46]]}
   ],
   [
     {"en":"“Why?” said Harry.","zh":"“为什么？”哈利说。","audio":"./audio/dale-ch3/0120.mp3","links":[[1,4,1,4],[7,11,8,9],[12,17,6,8]]}
@@ -251,7 +251,7 @@ window.chapter3 = [
     {"en":"It only took Harry one trip upstairs to move everything he owned from the cupboard to this room.","zh":"哈利只往楼上跑了一趟，就把属于自己的全部东西从碗柜搬到了这个房间。","audio":"./audio/dale-ch3/0124.mp3","links":[[3,7,2,3],[13,18,0,2],[19,27,6,10],[28,36,4,6],[40,44,25,27],[45,55,18,22],[59,64,13,18],[74,82,23,25],[91,95,30,32]]},
     {"en":"He sat down on the bed and stared around him.","zh":"他在床上坐下，怔怔地打量着四周。","audio":"./audio/dale-ch3/0125.mp3","links":[[3,11,4,6],[19,22,2,4],[27,33,7,13],[34,44,13,15]]},
     {"en":"Nearly everything in here was broken.","zh":"这里面几乎每样东西都是坏的。","audio":"./audio/dale-ch3/0126.mp3","links":[[0,6,3,5],[7,17,5,9],[18,25,0,3],[30,36,11,13]]},
-    {"en":"The month-old video camera was lying on top of a small, working tank Dudley had once driven over the next door neighbor’s dog; in the corner was Dudley’s first-ever television set, which he’d put his foot through when his favorite program had been canceled; there was a large birdcage, which had once held a parrot that Dudley had swapped at school for a real air rifle, which was up on a shelf with the end all bent because Dudley had sat on it.","zh":"那台才买了一个月的摄像机正躺在一辆还能开动的小坦克上面，达力曾经开着它碾过隔壁邻居家的狗；角落里放着达力的第一台电视机，他最喜欢的节目被取消时，他一脚把它踹穿了；还有一个大鸟笼，里面曾养过一只鹦鹉，被达力在学校里换了一把真气枪，那把气枪就在高处的架子上，枪口那一头因为被达力坐过而彻底弯掉了。","audio":"./audio/dale-ch3/0127.mp3","links":[[4,13,2,9],[14,26,9,12],[31,36,13,15],[37,46,25,27],[49,54,22,23],[56,63,17,22],[64,68,23,25],[69,75,28,30],[80,84,30,32],[85,91,32,34],[92,96,35,37],[101,110,37,39],[111,121,39,43],[122,125,43,44],[134,140,45,47],[145,153,50,53],[154,164,53,56],[165,179,56,59],[200,204,73,75],[205,212,77,80],[222,230,61,65],[231,238,65,67],[248,256,68,70],[270,275,85,86],[276,284,86,88],[296,300,91,92],[301,305,92,94],[308,314,96,98],[320,326,100,102],[331,338,106,108],[342,348,103,105],[355,359,110,111],[360,369,111,113],[389,394,123,125],[404,407,127,132],[408,416,140,145],[417,424,132,134],[425,431,135,137],[436,442,137,139]]},
+    {"en":"The month-old video camera was lying on top of a small, working tank Dudley had once driven over the next door neighbor’s dog; in the corner was Dudley’s first-ever television set, which he’d put his foot through when his favorite program had been canceled; there was a large birdcage, which had once held a parrot that Dudley had swapped at school for a real air rifle, which was up on a shelf with the end all bent because Dudley had sat on it.","zh":"那台才买了一个月的摄像机正躺在一辆还能开动的小坦克上面，达力曾经开着它碾过隔壁邻居家的狗；角落里放着达力的第一台电视机，他最喜欢的节目被取消时，他一脚把它踹穿了；还有一个大鸟笼，里面曾养过一只鹦鹉，达力在学校用那只鹦鹉换了一把真的气枪，那把气枪就在高处的架子上，枪口那一头因为被达力坐过而彻底弯掉了。","audio":"./audio/dale-ch3/0127.mp3","links":[[4,13,2,9],[14,26,9,12],[31,36,13,15],[37,46,25,27],[49,54,22,23],[56,63,17,22],[64,68,23,25],[69,75,28,30],[80,84,30,32],[85,91,32,34],[92,96,35,37],[101,110,37,39],[111,121,39,43],[122,125,43,44],[134,140,45,47],[145,153,50,53],[154,164,53,56],[165,179,56,59],[200,204,73,75],[205,212,77,80],[222,230,61,65],[231,238,65,67],[248,256,68,70],[270,275,85,86],[276,284,86,88],[296,300,91,92],[301,305,92,94],[308,314,96,98],[320,338,28,30,109,111],[339,348,101,104],[353,369,111,117],[389,394,127,129],[404,407,131,136],[408,416,144,149],[417,424,136,138],[425,431,139,141],[436,442,141,143]]},
     {"en":"Other shelves were full of books.","zh":"别的架子上摆满了书。","audio":"./audio/dale-ch3/0128.mp3","links":[[0,5,0,2],[6,13,2,4],[19,26,5,8],[27,32,8,9]]},
     {"en":"They were the only things in the room that looked as though they’d never been touched.","zh":"它们是房间里唯一看起来好像从来没人碰过的东西。","audio":"./audio/dale-ch3/0129.mp3","links":[[14,18,6,8],[19,25,20,22],[33,37,3,5],[43,49,8,11],[50,59,11,13],[67,72,13,16],[78,85,17,19]]}
   ],
@@ -262,7 +262,7 @@ window.chapter3 = [
   [
     {"en":"Harry sighed and stretched out on the bed.","zh":"哈利叹了口气，在床上伸展身子躺下。","audio":"./audio/dale-ch3/0132.mp3","links":[[0,5,0,2],[6,12,2,6],[17,30,10,16],[38,41,8,10]]},
     {"en":"Yesterday he’d have given anything to be up here.","zh":"昨天他还愿意付出一切，只求能住到这楼上来。","audio":"./audio/dale-ch3/0133.mp3","links":[[0,9,0,2],[20,25,6,8],[26,34,8,10],[41,48,16,19]]},
-    {"en":"Today he’d rather be back in his cupboard with that letter than up here without it.","zh":"今天他宁愿拿着那封信回到自己的碗柜里，也不愿没有它待在这楼上。","audio":"./audio/dale-ch3/0134.mp3","links":[[0,5,0,2],[6,17,2,5],[21,25,10,12],[33,41,15,17],[42,46,5,7],[52,58,9,10],[59,63,19,22],[64,71,27,30],[72,79,22,24]]}
+    {"en":"Today he’d rather be back in his cupboard with that letter than up here without it.","zh":"今天他宁愿拿着那封信回到自己的碗柜里，也不愿没有它待在这楼上。","audio":"./audio/dale-ch3/0134.mp3","links":[[0,5,0,2],[6,17,2,5],[21,25,10,12],[33,41,15,17],[42,46,5,7],[52,58,9,10],[64,71,27,30],[72,79,22,24]]}
   ],
   [
     {"en":"Next morning at breakfast, everyone was rather quiet.","zh":"第二天早上吃早饭时，大家都相当安静。","audio":"./audio/dale-ch3/0135.mp3","links":[[0,12,0,5],[16,25,6,8],[27,35,10,12],[40,46,13,15],[47,52,15,17]]},
@@ -338,7 +338,7 @@ window.chapter3 = [
   ],
   [
     {"en":"Uncle Vernon stayed at home again.","zh":"弗农姨父又待在了家里。","audio":"./audio/dale-ch3/0175.mp3","links":[[0,12,0,4],[13,19,5,7],[23,27,8,10],[28,33,4,5]]},
-    {"en":"After burning all the letters, he got out a hammer and nails and boarded up the cracks around the front and back doors so no one could go out.","zh":"他把所有的信都烧掉之后，拿出锤子和钉子，用木板把前后门周围的缝隙钉死，这样就没人能出去了。","audio":"./audio/dale-ch3/0176.mp3","links":[[0,5,9,11],[6,13,7,9],[14,17,2,5],[22,29,5,6],[34,41,12,14],[44,50,14,16],[55,60,17,19],[65,75,20,23,32,34],[80,86,30,32],[87,93,27,30],[98,103,24,25],[108,112,25,26],[113,118,26,27],[122,128,38,40],[135,141,41,43]]},
+    {"en":"After burning all the letters, he got out a hammer and nails and boarded up the cracks around the front and back doors so no one could go out.","zh":"他把所有的信都烧掉之后，拿出锤子和钉子，用木板把前后门周围的缝隙钉死，这样就没人能出去了。","audio":"./audio/dale-ch3/0176.mp3","links":[[0,5,9,11],[6,13,7,9],[14,17,2,5],[22,29,5,6],[34,41,12,14],[44,50,14,16],[55,60,17,19],[65,75,20,23,32,34],[80,86,30,32],[87,93,27,30],[98,118,24,27],[122,128,38,40],[135,141,41,43]]},
     {"en":"He hummed “Tiptoe Through the Tulips” as he worked, and jumped at small noises.","zh":"他一边干活，一边哼着《踮起脚尖穿过郁金香》，一有细微的响动就吓得直跳。","audio":"./audio/dale-ch3/0177.mp3","links":[[3,9,8,10],[11,17,11,15],[18,25,15,17],[30,36,17,20],[44,50,3,5],[56,62,30,34],[66,71,24,27],[72,78,27,29]]}
   ],
   [
@@ -368,7 +368,7 @@ window.chapter3 = [
     {"en":"“Out! OUT!”","zh":"“出去！出去！”","audio":"./audio/dale-ch3/0188.mp3","links":[[1,4,1,3],[6,9,4,6]]}
   ],
   [
-    {"en":"Uncle Vernon seized Harry round the waist and threw him into the hall.","zh":"弗农姨父拦腰一把抓住哈利，把他扔进了门厅。","audio":"./audio/dale-ch3/0189.mp3","links":[[0,12,0,4],[13,19,6,10],[20,25,10,12],[26,31,4,5],[36,41,5,6],[46,51,15,16],[56,60,16,17],[65,69,18,20]]},
+    {"en":"Uncle Vernon seized Harry round the waist and threw him into the hall.","zh":"弗农姨父拦腰一把抓住哈利，把他扔进了门厅。","audio":"./audio/dale-ch3/0189.mp3","links":[[0,12,0,4],[13,19,6,10],[20,25,10,12],[26,41,4,6],[46,51,15,16],[56,60,16,17],[65,69,18,20]]},
     {"en":"When Aunt Petunia and Dudley had run out with their arms over their faces, Uncle Vernon slammed the door shut.","zh":"等佩妮姨妈和达力用胳膊护着脸跑出来之后，弗农姨父砰的一声摔上了门。","audio":"./audio/dale-ch3/0190.mp3","links":[[0,4,0,1,17,19],[5,17,1,5],[22,28,6,8],[33,40,14,17],[52,56,9,11],[57,61,11,13],[68,73,13,14],[75,87,20,24],[88,95,24,29],[100,104,31,32],[105,109,29,30]]},
     {"en":"They could hear the letters still streaming into the room, bouncing off the walls and floor.","zh":"他们还能听见信件源源不断地涌进屋里，撞在墙壁和地板上弹来弹去。","audio":"./audio/dale-ch3/0191.mp3","links":[[11,15,4,6],[20,27,6,8],[28,33,2,3],[34,43,8,14],[44,48,14,15],[53,57,15,17],[59,71,18,20,26,30],[76,81,20,22],[86,91,23,25]]}
   ],
