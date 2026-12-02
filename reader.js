@@ -51,6 +51,16 @@
       partsDir: 'audio/parts-ch3/',
       bookmarkKey: 'harry-potter-reader:chapter-3:last-sentence',
     },
+    4: {
+      id: 4,
+      titleEn: 'The Keeper of the Keys',
+      titleZh: '第四章 · 钥匙保管员',
+      ariaLabel: '第四章正文',
+      data: () => window.chapter4 || [],
+      parts: () => window.sentenceParts4 || {},
+      partsDir: 'audio/parts-ch4/',
+      bookmarkKey: 'harry-potter-reader:chapter-4:last-sentence',
+    },
   };
 
   let currentChapter = CHAPTERS[1];
