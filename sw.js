@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'hp-reader-shell-v11';
+const SHELL_CACHE = 'hp-reader-shell-v12';
 const AUDIO_CACHE = 'hp-reader-audio-v1';
 const RUNTIME_CACHE = 'hp-reader-runtime-v1';
 const ACTIVE_CACHES = new Set([SHELL_CACHE, AUDIO_CACHE, RUNTIME_CACHE]);
@@ -8,7 +8,7 @@ const SHELL_ASSETS = [
   './index.html',
   './reader.css?v=12',
   './chapter.js?v=6',
-  './chapter2.js?v=2',
+  './chapter2.js?v=3',
   './chapter3.js?v=2',
   './chapter4.js?v=3',
   './sentence-parts.js?v=8',
