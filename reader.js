@@ -61,6 +61,16 @@
       partsDir: 'audio/parts-ch4/',
       bookmarkKey: 'harry-potter-reader:chapter-4:last-sentence',
     },
+    5: {
+      id: 5,
+      titleEn: 'Diagon Alley',
+      titleZh: '第五章 · 对角巷',
+      ariaLabel: '第五章：对角巷',
+      data: () => window.chapter5 || [],
+      parts: () => window.sentenceParts5 || {},
+      partsDir: 'audio/parts-ch5/',
+      bookmarkKey: 'harry-potter-reader:chapter-5:last-sentence',
+    },
   };
 
   let currentChapter = CHAPTERS[1];
