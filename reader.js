@@ -71,6 +71,16 @@
       partsDir: 'audio/parts-ch5/',
       bookmarkKey: 'harry-potter-reader:chapter-5:last-sentence',
     },
+    6: {
+      id: 6,
+      titleEn: 'The Journey from Platform Nine and Three-Quarters',
+      titleZh: '第六章 · 海格举起一只巨大的拳头，在城堡大门上敲了三下。',
+      ariaLabel: '第六章：海格举起一只巨大的拳头，在城堡大门上敲了三下。',
+      data: () => window.chapter6 || [],
+      parts: () => window.sentenceParts6 || {},
+      partsDir: 'audio/parts-ch6/',
+      bookmarkKey: 'harry-potter-reader:chapter-6:last-sentence',
+    },
   };
 
   let currentChapter = CHAPTERS[1];
