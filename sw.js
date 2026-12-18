@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'hp-reader-shell-v15-ch6';
+const SHELL_CACHE = 'hp-reader-shell-v16-long-reading';
 const AUDIO_CACHE = 'hp-reader-audio-v1';
 const RUNTIME_CACHE = 'hp-reader-runtime-v1';
 const ACTIVE_CACHES = new Set([SHELL_CACHE, AUDIO_CACHE, RUNTIME_CACHE]);
@@ -20,14 +20,15 @@ const SHELL_ASSETS = [
   './chapter6.js?v=1',
   './sentence-parts6.js?v=1',
   './reader.js?v=15',
-  './notes_speech.js?v=11',
+  './notes_speech.js?v=12',
   './config.js',
   './config.js?v=2026-11-02c',
   './speech_recorder.js?v=2026-11-02c',
-  './speech_adaptive_app.js?v=2026-11-25b',
-  './speech_adaptive_worker.js?v=13',
-  './speech_adaptive_worker.js?v=13&local=1',
+  './speech_adaptive_app.js?v=2026-12-19a',
+  './speech_adaptive_worker.js?v=14',
+  './speech_adaptive_worker.js?v=14&local=1',
   './speech_word_core.js?v=1',
+  './speech_long_passage.js?v=1',
   './speech_adaptive_assets.js?v=6',
   './speech_adaptive_core.js?v=1',
   './speech_adaptive_phonetic.js?v=1',

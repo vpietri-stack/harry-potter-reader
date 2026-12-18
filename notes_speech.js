@@ -11,6 +11,7 @@
   controls.append(mic, replay, status); player.append(controls);
   if (window.ResizeObserver) new ResizeObserver(() => document.documentElement.style.setProperty("--notes-player-height", player.offsetHeight + "px")).observe(player);
   let target = null, phase = 'idle', generation = 0, recorder = null, assessment = null, timer = null, recordingURL = null, ownAudio = null, runtime = null;
+  const MAX_RECORDING_MS = 120000;
   const message = text => { status.textContent = text; };
   const practicePrompt = () => target?.partNumber
     ? '点麦克风试读第 ' + target.partNumber + ' 段，读完再点一次停止。'
@@ -49,33 +50,37 @@
     return new Promise((resolve, reject) => { const el = document.createElement('script'); el.src = src; el.onload = resolve; el.onerror = () => { el.remove(); reject(new Error('load')); }; document.head.append(el); });
   }
   async function engine() {
-    try { if (parent !== window && parent.AdaptiveSpeech?.enabled && parent.Recorder) return { engine: parent.AdaptiveSpeech, Recorder: parent.Recorder }; } catch (_) {}
+    try { if (parent !== window && parent.AdaptiveSpeech?.supportsLongPassages && parent.AdaptiveSpeech.enabled && parent.Recorder) return { engine: parent.AdaptiveSpeech, Recorder: parent.Recorder }; } catch (_) {}
     if (!runtime) runtime = (async () => {
       if (!window.Recorder) await script('speech_recorder.js?v=2026-11-02c');
       if (!window.AdaptiveSpeech?.enabled) {
         if (typeof SPEECH_PRACTICE_ENABLED === 'undefined') await script('config.js?v=2026-11-02c');
-        await script('speech_adaptive_app.js?v=2026-11-25b');
+        await script('speech_adaptive_app.js?v=2026-12-19a');
       }
       if (!window.AdaptiveSpeech?.enabled) throw new Error('Adaptive speech unavailable');
       return { engine: window.AdaptiveSpeech, Recorder: window.Recorder };
     })().catch(error => { runtime = null; throw error; });
     return runtime;
   }
-  async function finish(ticket, api) {
+  async function finish(ticket, api, reachedLimit = false) {
     if (ticket !== generation || phase !== 'recording') return;
-    clearTimeout(timer); phase = 'checking'; mic.disabled = true; mic.textContent = '正在听…'; message('正在听你的录音…');
+    clearTimeout(timer); phase = 'checking'; mic.disabled = true; mic.textContent = '正在听…'; message(reachedLimit ? '已录满两分钟，正在检查这一段…' : '正在听你的录音…');
     const active = recorder; recorder = null;
     try {
       const blob = await active.stop();
       if (ticket !== generation) return;
       if (!blob || blob.size < 1000) { message('录音太短了，再试一次吧。'); return; }
       discard(); recordingURL = URL.createObjectURL(blob); replay.disabled = false;
-      assessment = new AbortController(); timer = setTimeout(() => { cancel(); message('这次等得有点久，可以再试一次。'); }, 90000);
+      assessment = new AbortController(); timer = setTimeout(() => { cancel(); message('这次等得有点久，可以再试一次。'); }, 180000);
       const result = await api.engine.transcribe(blob, { target: target.text, assessmentProfile: target.assessmentProfile, signal: assessment.signal });
       if (ticket !== generation) return;
       render(target.pictureBookPage && window.PhonicsPictureBookContent ? PhonicsPictureBookContent.assess(result.text, PhonicsPictureBookContent.pages[target.pictureBookPage - 1], result) : result.targetWords);
       if (result.phonicsAudioDetected === false) {
         message('没有听到清楚的声音，请靠近麦克风再读一次。');
+      } else if (result.targetStatus === 'recording-too-long') {
+        message('录音超过两分钟了。可以听录音，或分段再试。');
+      } else if (result.targetStatus === 'unassessed') {
+        message('这次没能检查这段朗读。可以听录音，或试着分段读。');
       } else if (result.targetStatus === 'unavailable') {
         message('暂时没能检查这些词。可以听自己的录音，或再试一次。');
       } else if (result.pronunciation?.hasSpeech && result.pronunciation?.stars > 0) {
@@ -90,7 +95,11 @@
       } else {
         message('绿色是听清的词。可以听自己的录音，或再试一次。');
       }
-    } catch (_) { if (ticket === generation) message('这次没听清。可以听自己的录音，或再试一次。'); }
+    } catch (error) {
+      if (ticket === generation) message(error?.code === 'SPEECH_TIMEOUT'
+        ? '检查录音花了太久。可以听录音，或试着分段读。'
+        : '这次没能检查录音。可以听录音，或再试一次。');
+    }
     finally { if (ticket === generation) { clearTimeout(timer); assessment = null; idle(); } }
   }
   mic.addEventListener('click', async () => {
@@ -115,7 +124,7 @@
       message(target.partNumber
         ? '正在录音，请读第 ' + target.partNumber + ' 段。读完再点一次麦克风。'
         : '正在录音，读完再点一次麦克风。');
-      timer = setTimeout(() => { if (ticket === generation) finish(ticket, api); }, 20000);
+      timer = setTimeout(() => { if (ticket === generation) finish(ticket, api, true); }, MAX_RECORDING_MS);
     } catch (error) {
       if (ticket !== generation) return;
       cancel(); message(error.name === 'NotAllowedError' ? '请允许使用麦克风，然后再试一次。' : '语音暂时没准备好。仍然可以点读，稍后再试。');

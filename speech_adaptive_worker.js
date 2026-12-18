@@ -1,6 +1,7 @@
 import {prepareAdaptiveAssets,sha256} from './speech_adaptive_assets.js?v=6';
 import {compactLexicon,decide,sentenceFeatures,binaryProbability} from './speech_adaptive_core.js?v=1';
 import {expectedWordSimilarity} from './speech_adaptive_phonetic.js?v=1';
+import {assessPassage, LONG_RECORDING_MS} from './speech_long_passage.js?v=1';
 import {words,disposeTensors,stats} from './speech_target.js?v=2026-10-28b';
 import {evidence,warmZeroContexts} from './speech_adaptive_evidence.js?v=2';
 import {verifyPhonics} from './phonics_speech_evidence.js?v=3';
@@ -169,26 +170,14 @@ async function runZipaForward(audio){
  }finally{x.dispose();xLens.dispose();if(out)disposeTensors(out);}
 }
 
-let busy=false;
-self.onmessage=async e=>{
- const {id,action,audio,target,assessmentProfile}=e.data;
- if(busy){postMessage({id,error:'A recording is already being checked'});return;}
- busy=true;
- try{
-  await load(id);
-  if(action==='load'){
-   if(e.data.waitForZipa){busy=false;await ensureZipa();}
-   else{void ensureZipa();}
-   postMessage({id,ready:true,assetBytes:assets.total+zipaTotalBytes,networkBytes:assets.networkBytes+zipaNetworkBytes,reusedBytes:assets.reusedBytes+zipaReusedBytes,configuration:assets.config.id,zipaReady:Boolean(zipaModel),zipaError});
-   return;
-  }
+async function assessShort(audio,target,assessmentProfile){
   const targetWords=words(target||'');
   if(!(audio instanceof Float32Array)||!targetWords.length||targetWords.length>40||audio.some(x=>!Number.isFinite(x)))throw Error('Choose a short English word or sentence');
   const audioStats=stats(audio),started=performance.now();
   const neutral=()=>({status:'unassessed',targetWords:targetWords.map(w=>({text:w.text,heardClear:false,basis:null})),transcript:'',pronunciation:{hasSpeech:false,overall:0,stars:0,headline:''},audioStats,totalMs:performance.now()-started});
-  if(audioStats.seconds<assets.config.audio.minimumSeconds||audioStats.seconds>assets.config.audio.maximumSeconds){postMessage({id,...neutral()});return;}
+  if(audioStats.seconds<assets.config.audio.minimumSeconds||audioStats.seconds>assets.config.audio.maximumSeconds)return neutral();
   const vadScores=await speechPresence(audio);
-  if(Math.max(...vadScores)<assets.config.vad.thresholdMax){postMessage({id,...neutral(),vadMax:Math.max(...vadScores)});return;}
+  if(Math.max(...vadScores)<assets.config.vad.thresholdMax)return {...neutral(),vadMax:Math.max(...vadScores)};
   const isWord=targetWords.length===1;
   contextSeconds=isWord?assets.config.word.contextMinimumSec:assets.config.sentence.contextMinimumSec;
   const phonicsProfile=assessmentProfile==='phonics1'||assessmentProfile==='phonics1-initial';
@@ -266,6 +255,44 @@ self.onmessage=async e=>{
      :((pronunciation.overall>=55||(greenOrYellow*2>=targetResult.length&&redWords.length<targetResult.length))?2:1);
    }catch(err){pronunciation=null;zipaAssessError=String(err?.message||err).slice(0,200);}
   }
-  postMessage({id,status:'checked',targetWords:targetResult,transcript:result.transcript,pronunciation,zipaError,zipaAssessError,phonicsInitials,phonicsWordTranscript,phonicsWordInitials,phonicsAlternatives,phonicsSoundUnassessed,audioStats,totalMs:performance.now()-started,contextMinimumSec:contextSeconds,vadMax:Math.max(...vadScores),sharedEncoderVerified:result.sharedEncoderVerifiedByRunCount,configuration:assets.config.id});
+  return {status:'checked',targetWords:targetResult,transcript:result.transcript,pronunciation,zipaError,zipaAssessError,phonicsInitials,phonicsWordTranscript,phonicsWordInitials,phonicsAlternatives,phonicsSoundUnassessed,audioStats,totalMs:performance.now()-started,contextMinimumSec:contextSeconds,vadMax:Math.max(...vadScores),sharedEncoderVerified:result.sharedEncoderVerifiedByRunCount,configuration:assets.config.id};
+}
+
+let busy=false;
+self.onmessage=async e=>{
+ const {id,action,audio,target,assessmentProfile}=e.data;
+ if(busy){postMessage({id,error:'A recording is already being checked'});return;}
+ busy=true;
+ try{
+  await load(id);
+  if(action==='load'){
+   if(e.data.waitForZipa){busy=false;await ensureZipa();}
+   else{void ensureZipa();}
+   postMessage({id,ready:true,assetBytes:assets.total+zipaTotalBytes,networkBytes:assets.networkBytes+zipaNetworkBytes,reusedBytes:assets.reusedBytes+zipaReusedBytes,configuration:assets.config.id,zipaReady:Boolean(zipaModel),zipaError});
+   return;
+  }
+  const targetWords=words(target||'');
+  if(!(audio instanceof Float32Array)||!targetWords.length||targetWords.length>320||audio.some(x=>!Number.isFinite(x)))throw Error('Invalid speech input');
+  const audioStats=stats(audio);
+  // Keep the verified short/phonics pipeline intact. Do not change model
+  // configuration or send recordings off-device.
+  if(assessmentProfile==='phonics1'||assessmentProfile==='phonics1-initial'
+      ||(audioStats.seconds<=assets.config.audio.maximumSeconds&&targetWords.length<=40)){
+   postMessage({id,...await assessShort(audio,target,assessmentProfile)});return;
+  }
+  if(audioStats.seconds>LONG_RECORDING_MS/1000+1){postMessage({id,status:'recording-too-long'});return;}
+  const started=performance.now();
+  const result=await assessPassage(audio,target,{
+   decode:async chunk=>{
+    if(stats(chunk).seconds<assets.config.audio.minimumSeconds)return '';
+    const vadScores=await speechPresence(chunk);
+    if(Math.max(...vadScores)<assets.config.vad.thresholdMax)return '';
+    contextSeconds=assets.config.sentence.contextMinimumSec;
+    const decoded=await pipe(chunk,{max_new_tokens:assets.config.generation.maxSentenceTokens,do_sample:false});
+    return decoded.text||'';
+   },
+   assess:(chunk,text)=>assessShort(chunk,text,undefined),
+  });
+  postMessage({id,...result,audioStats,totalMs:performance.now()-started,configuration:assets.config.id});
  }catch(e){postMessage({id,error:String(e.message||e).slice(0,400)});}finally{busy=false;}
 };

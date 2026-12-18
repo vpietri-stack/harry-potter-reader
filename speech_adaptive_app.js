@@ -3,6 +3,7 @@
 (function (w) {
   'use strict';
   const enabled = typeof SPEECH_PRACTICE_ENABLED !== 'undefined' && SPEECH_PRACTICE_ENABLED;
+  const LONG_ASSESSMENT_TIMEOUT_MS = 170000;
   let worker, pending, loading, ready = false, sequence = 0, preferLocal = true, assessing = false;
   const listeners = new Set();
   function error(message, code) { const e = new Error(message); e.code = code; return e; }
@@ -36,7 +37,7 @@
   }
   function startWorker() {
     if (worker) return;
-    const instance = new Worker('speech_adaptive_worker.js?v=13' + (preferLocal ? '&local=1' : ''), { type: 'module' });
+    const instance = new Worker('speech_adaptive_worker.js?v=14' + (preferLocal ? '&local=1' : ''), { type: 'module' });
     worker = instance;
     instance.onmessage = e => {
       if (worker === instance && e.data && e.data.id === undefined && e.data.log) { w.__speechLog?.(e.data.log); return; }
@@ -112,7 +113,9 @@
       if (signal?.aborted) throw error('Speech cancelled', 'SPEECH_ABORTED');
       abort = () => reset(error('Speech cancelled', 'SPEECH_ABORTED'));
       signal?.addEventListener('abort', abort, { once: true });
-      const r = await request('assess', { audio, target: options.target, assessmentProfile: options.assessmentProfile }, 15000);
+      const wordCount = (options.target?.match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu) || []).length;
+      const longPassage = !phonics && (audio.length > 320000 || wordCount > 40);
+      const r = await request('assess', { audio, target: options.target, assessmentProfile: options.assessmentProfile }, longPassage ? LONG_ASSESSMENT_TIMEOUT_MS : 15000);
       const result = { text: r.transcript, targetWords: r.targetWords, targetStatus: r.status, pronunciation: r.pronunciation, targetCheckMs: r.totalMs, configuration: r.configuration };
       if (!phonics) return result;
       const verified = phonics.verifyPhonics({ ...result, phonicsInitials: r.phonicsInitials, phonicsWordTranscript: r.phonicsWordTranscript, phonicsWordInitials: r.phonicsWordInitials, phonicsAlternatives: r.phonicsAlternatives }, audio, options.target, initialFocus);
@@ -124,7 +127,7 @@
     w.addEventListener('pagehide', e => { if (e.persisted) pause(); else reset(); });
     w.addEventListener('pageshow', e => { if (e.persisted && !document.hidden) resume(); });
   }
-  w.AdaptiveSpeech = { enabled, load, transcribe, isBusy: () => assessing, isReady: () => ready,
+  w.AdaptiveSpeech = { enabled, supportsLongPassages: true, load, transcribe, isBusy: () => assessing, isReady: () => ready,
     resetLoad: () => { if (!assessing && !loading) reset(); } };
 
   let starAudioCtx = null, starOverlayTimer = null, starCleanupTimer = null;
