@@ -293,7 +293,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "It was lucky that Aunt Petunia didn’t come in to vacuum anymore, because Hedwig kept bringing back dead mice.",
+      "en": "It was lucky that Aunt Petunia didn’t come in to vacuum any more, because Hedwig kept bringing back dead mice.",
       "audio": "./audio/dale-ch6/0009.mp3",
       "zh": "幸好佩妮姨妈不再进来用吸尘器打扫了，因为海德薇老是叼死老鼠回来。",
       "links": [
@@ -316,29 +316,29 @@ window.chapter6 = [
           16
         ],
         [
-          73,
-          79,
+          74,
+          80,
           20,
           23
         ],
         [
-          80,
-          98,
+          81,
+          99,
           23,
           26,
           29,
           31
         ],
         [
-          99,
-          108,
+          100,
+          109,
           26,
           29
         ]
       ]
     },
     {
-      "en": "Every night before he went to sleep, Harry ticked off another day on the piece of paper he had pinned to the wall, counting down to September the first.",
+      "en": "Every night before he went to sleep, Harry ticked off another day on a piece of paper he had pinned to the wall, counting down to September the first.",
       "audio": "./audio/dale-ch6/0010.mp3",
       "zh": "每天晚上睡觉前，哈利就在钉在墙上的那张纸上划掉一天，数着还有多少天到九月一日。",
       "links": [
@@ -367,20 +367,20 @@ window.chapter6 = [
           23
         ],
         [
-          95,
-          113,
+          93,
+          111,
           12,
           16
         ],
         [
-          115,
-          128,
+          113,
+          126,
           26,
           33
         ],
         [
-          132,
-          151,
+          130,
+          149,
           34,
           38
         ]
@@ -752,7 +752,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“I don’t know,” said Harry, realizing this for the first time.",
+      "en": "“I don’t know,” said Harry, realising this for the first time.",
       "audio": "./audio/dale-ch6/0026.mp3",
       "zh": "“我不知道。”哈利说，这才头一回意识到这个问题。",
       "links": [
@@ -2319,7 +2319,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Nine and three-quarters!” piped a small girl, also red-headed, who was holding her hand, “Mom, can’t I go …”",
+      "en": "“Nine and three-quarters!” piped a small girl, also red-headed, who was holding her hand, “Mum, can’t I go …”",
       "audio": "./audio/dale-ch6/0079.mp3",
       "zh": "“九又四分之三！”一个也长着红头发的小女孩牵着妈妈的手，尖声说：“妈妈，我不能一起去吗……”",
       "links": [
@@ -2416,7 +2416,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "What looked like the oldest boy marched toward platforms nine and ten.",
+      "en": "What looked like the oldest boy marched towards platform nine and ten.",
       "audio": "./audio/dale-ch6/0082.mp3",
       "zh": "看起来年纪最大的男孩大步朝九号和十号站台走去。",
       "links": [
@@ -2439,7 +2439,7 @@ window.chapter6 = [
           12
         ],
         [
-          47,
+          48,
           69,
           13,
           20
@@ -2839,7 +2839,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "She pointed at the last and youngest of her sons.",
+      "en": "She pointed to the last and youngest of her sons.",
       "audio": "./audio/dale-ch6/0097.mp3",
       "zh": "她指了指排在最后面、年纪最小的那个儿子。",
       "links": [
@@ -2995,7 +2995,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "“All you have to do is walk straight at the barrier between platforms nine and ten.",
+      "en": "“All you have to do is to walk straight at the barrier between platforms nine and ten.",
       "audio": "./audio/dale-ch6/0103.mp3",
       "zh": "“你只要径直朝九号和十号站台之间的隔墙走过去就行。",
       "links": [
@@ -3007,27 +3007,27 @@ window.chapter6 = [
         ],
         [
           23,
-          39,
+          42,
           4,
           7,
           19,
           22
         ],
         [
-          44,
-          51,
+          47,
+          54,
           17,
           19
         ],
         [
-          52,
-          59,
+          55,
+          62,
           14,
           16
         ],
         [
-          60,
-          82,
+          63,
+          85,
           7,
           14
         ]
@@ -3184,7 +3184,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "He started to walk toward it.",
+      "en": "He started to walk towards it.",
       "audio": "./audio/dale-ch6/0110.mp3",
       "zh": "他开始朝它走过去。",
       "links": [
@@ -3196,7 +3196,7 @@ window.chapter6 = [
         ],
         [
           14,
-          28,
+          29,
           3,
           8
         ]
@@ -3451,7 +3451,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "Smoke from the engine drifted over the heads of the chattering crowd, while cats of every color wound here and there between their legs.",
+      "en": "Smoke from the engine drifted over the heads of the chattering crowd, while cats of every colour wound here and there between their legs.",
       "audio": "./audio/dale-ch6/0119.mp3",
       "zh": "火车头冒出的烟从叽叽喳喳的人群头顶飘过，各种颜色的猫在人们的脚边钻来钻去。",
       "links": [
@@ -3481,19 +3481,19 @@ window.chapter6 = [
         ],
         [
           81,
-          95,
+          96,
           20,
           24
         ],
         [
-          96,
-          116,
+          97,
+          117,
           32,
           36
         ],
         [
-          117,
-          135,
+          118,
+          136,
           26,
           32
         ]
@@ -4394,7 +4394,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Coming, Mom.”",
+      "en": "“Coming, Mum.”",
       "audio": "./audio/dale-ch6/0152.mp3",
       "zh": "“来了，妈妈。”",
       "links": [
@@ -4576,7 +4576,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Mom — geroff.”",
+      "en": "“Mum — geroff.”",
       "audio": "./audio/dale-ch6/0158.mp3",
       "zh": "“妈，别弄了。”",
       "links": [
@@ -4719,9 +4719,9 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "He had already changed into his billowing black Hogwarts robes, and Harry noticed a shiny red and gold badge on his chest with the letter P on it.",
+      "en": "He had already changed into his billowing black Hogwarts robes, and Harry noticed a shiny silver badge on his chest with a letter P on it.",
       "audio": "./audio/dale-ch6/0165.mp3",
-      "zh": "他已经换上了在身后飘动的黑色霍格沃茨长袍。哈利注意到，他胸前别着一枚闪闪发亮的红金相间的徽章，上面有个字母 P。",
+      "zh": "他已经换上了在身后飘动的黑色霍格沃茨长袍。哈利注意到，他胸前别着一枚闪闪发亮的银色的徽章，上面有个字母 P。",
       "links": [
         [
           15,
@@ -4749,27 +4749,27 @@ window.chapter6 = [
         ],
         [
           90,
-          102,
+          96,
           39,
-          43
+          41
+        ],
+        [
+          97,
+          102,
+          42,
+          44
         ],
         [
           103,
-          108,
-          44,
-          46
-        ],
-        [
-          109,
-          121,
+          115,
           28,
           30
         ],
         [
+          123,
           131,
-          139,
-          51,
-          55
+          49,
+          53
         ]
       ]
     }
@@ -5233,7 +5233,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Great idea though, thanks, Mom.”",
+      "en": "“Great idea though, thanks, Mum.”",
       "audio": "./audio/dale-ch6/0185.mp3",
       "zh": "“不过，这主意真棒。谢了，妈妈。”",
       "links": [
@@ -5395,7 +5395,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Hey, Mom, guess what?",
+      "en": "“Hey, Mum, guess what?",
       "audio": "./audio/dale-ch6/0191.mp3",
       "zh": "“嘿，妈妈，你猜怎么着？",
       "links": [
@@ -5567,7 +5567,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Oh, Mom, can I go on the train and see him, Mom, oh please…”",
+      "en": "“Oh, Mum, can I go on the train and see him, Mum, oh please…”",
       "audio": "./audio/dale-ch6/0199.mp3",
       "zh": "“哦，妈妈，我能上火车去看看他吗？妈妈，求你啦……”",
       "links": [
@@ -6058,7 +6058,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Only joking, Mom.”",
+      "en": "“Only joking, Mum.”",
       "audio": "./audio/dale-ch6/0220.mp3",
       "zh": "“开个玩笑嘛，妈妈。”",
       "links": [
@@ -6098,7 +6098,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "Harry saw the boys’ mother waving and their sister, half laughing, half crying, running to keep up with the train until it gathered too much speed, then she fell back and waved.",
+      "en": "Harry saw the boys’ mother waving and their sister, half laughing, half crying, running to keep up with the train until it gathered too much speed, and then she fell back and waved.",
       "audio": "./audio/dale-ch6/0222.mp3",
       "zh": "哈利看到男孩们的妈妈正在挥手。他们的妹妹又哭又笑，跑着追火车，直到火车越来越快、再也追不上了，才慢下来挥手告别。",
       "links": [
@@ -6133,8 +6133,8 @@ window.chapter6 = [
           46
         ],
         [
-          157,
-          166,
+          161,
+          170,
           48,
           51
         ]
@@ -6286,7 +6286,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Anyone sitting there?” he asked, pointing at the seat opposite Harry.",
+      "en": "“Anyone sitting there?” he asked, pointing to the seat opposite Harry.",
       "audio": "./audio/dale-ch6/0228.mp3",
       "zh": "“那儿有人坐吗？”他指着哈利对面的座位问。",
       "links": [
@@ -6926,7 +6926,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "He sat and stared at Harry for a few moments, then, as though he had suddenly realized what he was doing, he looked quickly out of the window again.",
+      "en": "He sat and stared at Harry for a few moments, and then, as though he had suddenly realised what he was doing, he quickly looked out of the window again.",
       "audio": "./audio/dale-ch6/0256.mp3",
       "zh": "他坐着盯了哈利一会儿，似乎突然意识到自己在干什么，便又赶紧望向窗外。",
       "links": [
@@ -6943,14 +6943,14 @@ window.chapter6 = [
           10
         ],
         [
-          69,
-          86,
+          73,
+          90,
           13,
           18
         ],
         [
-          109,
-          147,
+          113,
+          151,
           26,
           33
         ]
@@ -7013,7 +7013,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "“I think Mom’s got a second cousin who’s an accountant, but we never talk about him.”",
+      "en": "“I think Mum’s got a second cousin who’s an accountant, but we never talk about him.”",
       "audio": "./audio/dale-ch6/0259.mp3",
       "zh": "“我想我妈有个远房表亲，是个会计，不过我们从来不提他。”",
       "links": [
@@ -7473,7 +7473,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "Ron reached inside his jacket and pulled out a fat gray rat, which was asleep.",
+      "en": "Ron reached inside his jacket and pulled out a fat grey rat, which was asleep.",
       "audio": "./audio/dale-ch6/0277.mp3",
       "zh": "罗恩把手伸进外套，掏出一只正在睡觉的胖灰老鼠。",
       "links": [
@@ -7537,31 +7537,31 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "Percy got an owl from my dad for being made a prefect, but they couldn’t aff— I mean, I got Scabbers instead.”",
+      "en": "Percy’s got an owl from my dad for being made a prefect, but they couldn’t aff— I mean, I got Scabbers instead.”",
       "audio": "./audio/dale-ch6/0279.mp3",
       "zh": "珀西当上级长，爸爸送了他一只猫头鹰，可他们买不……我是说，我就得了斑斑。”",
       "links": [
         [
-          13,
-          16,
+          15,
+          18,
           14,
           17
         ],
         [
-          33,
-          53,
+          35,
+          55,
           2,
           6
         ],
         [
-          78,
-          84,
+          80,
+          86,
           25,
           28
         ],
         [
-          92,
-          100,
+          94,
+          102,
           33,
           35
         ]
@@ -8175,49 +8175,49 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "What she did have were Bertie Bott’s Every Flavor Beans, Drooble’s Best Blowing Gum, Chocolate Frogs, Pumpkin Pasties, Cauldron Cakes, Licorice Wands, and a number of other strange things Harry had never seen in his life.",
+      "en": "What she did have were Bertie Bott’s Every Flavour Beans, Drooble’s Best Blowing Gum, Chocolate Frogs, Pumpkin Pasties, Cauldron Cakes, Liquorice Wands, and a number of other strange things Harry had never seen in his life.",
       "audio": "./audio/dale-ch6/0303.mp3",
       "zh": "她倒是有比比多味豆、吹宝超级泡泡糖、巧克力蛙、南瓜馅饼、坩埚蛋糕、甘草魔杖，还有好多哈利这辈子从没见过的怪东西。",
       "links": [
         [
           23,
-          55,
+          56,
           4,
           9
         ],
         [
-          57,
-          83,
+          58,
+          84,
           10,
           17
         ],
         [
-          85,
-          100,
+          86,
+          101,
           18,
           22
         ],
         [
-          102,
-          117,
+          103,
+          118,
           23,
           27
         ],
         [
-          119,
-          133,
+          120,
+          134,
           28,
           32
         ],
         [
-          135,
-          149,
+          136,
+          151,
           33,
           37
         ],
         [
-          173,
-          187,
+          175,
+          189,
           52,
           55
         ]
@@ -8778,7 +8778,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "He wore half-moon glasses, had a long, crooked nose, and flowing silver hair, beard, and mustache.",
+      "en": "He wore half-moon glasses, had a long, crooked nose, and flowing silver hair, beard, and moustache.",
       "audio": "./audio/dale-ch6/0328.mp3",
       "zh": "他戴着半月形眼镜，鼻子又长又弯，银白色的头发、胡须和小胡子都长长地垂着。",
       "links": [
@@ -8814,7 +8814,7 @@ window.chapter6 = [
         ],
         [
           89,
-          97,
+          98,
           26,
           29
         ]
@@ -8863,7 +8863,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "“Don’t tell me you’d never heard of Dumbledore!” said Ron.",
+      "en": "“Don’t tell me you’ve never heard of Dumbledore!” said Ron.",
       "audio": "./audio/dale-ch6/0331.mp3",
       "zh": "“别告诉我你从来没听说过邓布利多！”罗恩说。",
       "links": [
@@ -8874,14 +8874,14 @@ window.chapter6 = [
           5
         ],
         [
-          21,
-          35,
+          22,
+          36,
           6,
           12
         ],
         [
-          36,
-          46,
+          37,
+          47,
           12,
           16
         ]
@@ -9462,7 +9462,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "Soon he had not only Dumbledore and Morgana, but Hengist of Woodcraft, Alberic Grunnion, Circe, Paracelsus, and Merlin.",
+      "en": "Soon he had not only Dumbledore and Morgana, but Hengist of Woodcroft, Alberic Grunnion, Circe, Paracelsus, and Merlin.",
       "audio": "./audio/dale-ch6/0354.mp3",
       "zh": "没过多久，他不光有了邓布利多和莫甘娜，还有伍德克罗夫特的亨吉斯特、阿尔伯里克·格鲁尼翁、喀耳刻、帕拉塞尔苏斯和梅林。",
       "links": [
@@ -9511,7 +9511,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "He finally tore his eyes away from the druidess Cliodna, who was scratching her nose, to open a bag of Bertie Bott’s Every Flavor Beans.",
+      "en": "He finally tore his eyes away from the druidess Cliodna, who was scratching her nose, to open a bag of Bertie Bott’s Every Flavour Beans.",
       "audio": "./audio/dale-ch6/0355.mp3",
       "zh": "他终于把目光从正在挠鼻子的女德鲁伊克莉奥娜身上移开，拆了一袋比比多味豆。",
       "links": [
@@ -9537,7 +9537,7 @@ window.chapter6 = [
         ],
         [
           103,
-          135,
+          136,
           30,
           35
         ]
@@ -9565,56 +9565,56 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "“When they say every flavor, they mean every flavor — you know, you get all the ordinary ones like chocolate and peppermint and marmalade, but then you can get spinach and liver and tripe.",
+      "en": "“When they say every flavour, they mean every flavour — you know, you get all the ordinary ones like chocolate and peppermint and marmalade, but then you can get spinach and liver and tripe.",
       "audio": "./audio/dale-ch6/0357.mp3",
       "zh": "“他们说多味，那可真是什么味道都有。你知道，常见的有巧克力、薄荷和橘子酱，不过也可能吃到菠菜味、肝味或者牛肚味。",
       "links": [
         [
           15,
-          27,
+          28,
           4,
           6
         ],
         [
-          80,
-          93,
+          82,
+          95,
           22,
           25
         ],
         [
-          113,
-          123,
+          115,
+          125,
           30,
           32
         ],
         [
-          128,
-          137,
+          130,
+          139,
           33,
           36
         ],
         [
-          160,
-          167,
+          162,
+          169,
           44,
           47
         ],
         [
-          172,
-          177,
+          174,
+          179,
           48,
           50
         ],
         [
-          182,
-          187,
+          184,
+          189,
           52,
           55
         ]
       ]
     },
     {
-      "en": "George reckons he had a booger-flavored one once.”",
+      "en": "George reckons he had a booger-flavoured one once.”",
       "audio": "./audio/dale-ch6/0358.mp3",
       "zh": "乔治说他有一次吃到了一颗鼻屎味的。”",
       "links": [
@@ -9632,13 +9632,13 @@ window.chapter6 = [
         ],
         [
           24,
-          39,
+          40,
           12,
           15
         ],
         [
-          44,
-          48,
+          45,
+          49,
           4,
           7
         ]
@@ -9714,7 +9714,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "They had a good time eating the Every Flavor Beans.",
+      "en": "They had a good time eating the Every Flavour Beans.",
       "audio": "./audio/dale-ch6/0362.mp3",
       "zh": "他们吃多味豆吃得很开心。",
       "links": [
@@ -9726,14 +9726,14 @@ window.chapter6 = [
         ],
         [
           32,
-          50,
+          51,
           3,
           6
         ]
       ]
     },
     {
-      "en": "Harry got toast, coconut, baked bean, strawberry, curry, grass, coffee, sardine, and was even brave enough to nibble the end off a funny gray one Ron wouldn’t touch, which turned out to be pepper.",
+      "en": "Harry got toast, coconut, baked beans, strawberry, curry, grass, coffee, sardine, and was even brave enough to nibble off the end of a funny grey one Ron wouldn’t touch, which turned out to be pepper.",
       "audio": "./audio/dale-ch6/0363.mp3",
       "zh": "哈利吃到了烤面包、椰子、茄汁焗豆、草莓、咖喱、青草、咖啡和沙丁鱼味。他甚至鼓起勇气，把一颗罗恩不敢碰的怪灰豆咬了一小口，结果发现是胡椒味。",
       "links": [
@@ -9751,49 +9751,49 @@ window.chapter6 = [
         ],
         [
           26,
-          36,
+          37,
           12,
           16
         ],
         [
-          50,
-          55,
+          51,
+          56,
           20,
           22
         ],
         [
-          72,
-          79,
+          73,
+          80,
           29,
           32
         ],
         [
-          94,
-          106,
+          95,
+          107,
           37,
           41
         ],
         [
-          110,
-          116,
+          111,
+          117,
           54,
           59
         ],
         [
-          150,
-          164,
+          154,
+          168,
           47,
           50
         ],
         [
-          172,
-          188,
+          176,
+          192,
           60,
           65
         ],
         [
-          189,
-          195,
+          193,
+          199,
           65,
           68
         ]
@@ -10679,7 +10679,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "Scabbers stayed gray and fast asleep.",
+      "en": "Scabbers stayed grey and fast asleep.",
       "audio": "./audio/dale-ch6/0403.mp3",
       "zh": "斑斑还是灰的，仍然睡得很沉。",
       "links": [
@@ -10847,7 +10847,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "Harry looked at Ron, and was relieved to see by his stunned face that he hadn’t learned all the course books by heart either.",
+      "en": "Harry looked at Ron, and was relieved to see by his stunned face that he hadn’t learnt all the course books by heart either.",
       "audio": "./audio/dale-ch6/0409.mp3",
       "zh": "哈利看了看罗恩，见他一脸惊呆了的样子，知道他也没把所有课本背熟，这才松了口气。",
       "links": [
@@ -10870,8 +10870,8 @@ window.chapter6 = [
           18
         ],
         [
-          109,
-          117,
+          108,
+          116,
           29,
           31
         ]
@@ -11309,7 +11309,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "“Mom and Dad were in it, too.",
+      "en": "“Mum and Dad were in it, too.",
       "audio": "./audio/dale-ch6/0427.mp3",
       "zh": "“爸爸妈妈以前也在那里。",
       "links": [
@@ -11472,7 +11472,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "“So what do your oldest brothers do now that they’ve left, anyway?”",
+      "en": "“So what do your oldest brothers do now they’ve left, anyway?”",
       "audio": "./audio/dale-ch6/0434.mp3",
       "zh": "“对了，你年纪最大的两个哥哥毕业后都在做什么？”",
       "links": [
@@ -11484,13 +11484,13 @@ window.chapter6 = [
         ],
         [
           36,
-          57,
+          52,
           14,
           17
         ],
         [
-          59,
-          65,
+          54,
+          60,
           1,
           3
         ]
@@ -11735,31 +11735,31 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "’Course, everyone gets scared when something like this happens in case You-Know-Who’s behind it.”",
+      "en": "Of course, everyone gets scared when something like this happens in case You-Know-Who’s behind it.”",
       "audio": "./audio/dale-ch6/0445.mp3",
       "zh": "当然，一出这种事，大家都害怕，生怕是神秘人在背后搞鬼。”",
       "links": [
         [
-          9,
-          29,
+          11,
+          31,
           9,
           14
         ],
         [
-          63,
-          70,
+          65,
+          72,
           15,
           17
         ],
         [
-          71,
-          85,
+          73,
+          87,
           18,
           21
         ],
         [
-          86,
-          95,
+          88,
+          97,
           21,
           26
         ]
@@ -11925,9 +11925,9 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "“Oh, you wait, it’s the best game in the world —” And he was off, explaining all about the four balls and the positions of the seven players, describing famous games he’d been to with his brothers and the broomstick he’d like to get if he had the money.",
+      "en": "“Oh, you wait, it’s the best game in the world —” And he was off, explaining all about the four balls and the position of the seven players, describing famous games he’d been to with his brothers and the broomsticks he’d like to get if he had the money.",
       "audio": "./audio/dale-ch6/0453.mp3",
-      "zh": "“等着瞧吧，这可是全世界最好玩的运动！”他一下子就讲开了，解释四种球和七名球员的各个位置，还说起跟哥哥们一起看过的那些著名比赛，以及有了钱就想买的飞天扫帚。",
+      "zh": "“等着瞧吧，这可是全世界最好玩的运动！”他一下子就讲开了，解释四种球和七名球员的位置，还说起跟哥哥们一起看过的那些著名比赛，以及有了钱就想买的飞天扫帚。",
       "links": [
         [
           5,
@@ -11949,27 +11949,27 @@ window.chapter6 = [
         ],
         [
           110,
-          119,
-          42,
-          44
+          118,
+          40,
+          42
         ],
         [
-          127,
-          140,
+          126,
+          139,
           35,
           39
         ],
         [
-          153,
-          165,
-          59,
-          63
+          152,
+          164,
+          57,
+          61
         ],
         [
-          205,
+          204,
           215,
-          73,
-          77
+          71,
+          75
         ]
       ]
     },
@@ -12251,19 +12251,19 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "“And my names Malfoy, Draco Malfoy.”",
+      "en": "“And my name’s Malfoy, Draco Malfoy.”",
       "audio": "./audio/dale-ch6/0465.mp3",
       "zh": "“我姓马尔福，德拉科·马尔福。”",
       "links": [
         [
-          14,
-          20,
+          15,
+          21,
           3,
           6
         ],
         [
-          22,
-          34,
+          23,
+          35,
           7,
           14
         ]
@@ -14397,7 +14397,7 @@ window.chapter6 = [
       ]
     },
     {
-      "en": "They were carried along a dark tunnel, which seemed to be taking them right underneath the castle, until they reached a kind of underground harbor, where they clambered out onto rocks and pebbles.",
+      "en": "They were carried along a dark tunnel, which seemed to be taking them right underneath the castle, until they reached a kind of underground harbour, where they clambered out onto rocks and pebbles.",
       "audio": "./audio/dale-ch6/0551.mp3",
       "zh": "小船载着他们穿过一条黑暗的隧道，像是径直从城堡底下过去。最后，他们到了一个像地下码头的地方，手脚并用地爬上布满大大小小石头的岸。",
       "links": [
@@ -14415,19 +14415,19 @@ window.chapter6 = [
         ],
         [
           128,
-          146,
+          147,
           38,
           42
         ],
         [
-          159,
-          172,
+          160,
+          173,
           46,
           53
         ],
         [
-          178,
-          195,
+          179,
+          196,
           55,
           61
         ]
@@ -14546,7 +14546,7 @@ window.chapter6 = [
   ],
   [
     {
-      "en": "They walked up a flight of stone steps and crowded around the huge, oak front door.",
+      "en": "They walked up a flight of stone steps and crowded round the huge, oak front door.",
       "audio": "./audio/dale-ch6/0556.mp3",
       "zh": "他们走上一段石阶，挤在巨大的橡木大门前。",
       "links": [
@@ -14558,13 +14558,13 @@ window.chapter6 = [
         ],
         [
           43,
-          57,
+          56,
           9,
           11
         ],
         [
-          68,
-          82,
+          67,
+          81,
           14,
           18
         ]

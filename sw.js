@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'hp-reader-shell-v16-long-reading';
+const SHELL_CACHE = 'hp-reader-shell-v17-ch6-audio-aligned';
 const AUDIO_CACHE = 'hp-reader-audio-v1';
 const RUNTIME_CACHE = 'hp-reader-runtime-v1';
 const ACTIVE_CACHES = new Set([SHELL_CACHE, AUDIO_CACHE, RUNTIME_CACHE]);
@@ -17,8 +17,8 @@ const SHELL_ASSETS = [
   './sentence-parts4.js?v=1',
   './chapter5.js?v=2',
   './sentence-parts5.js?v=1',
-  './chapter6.js?v=1',
-  './sentence-parts6.js?v=1',
+  './chapter6.js?v=2',
+  './sentence-parts6.js?v=2',
   './reader.js?v=15',
   './notes_speech.js?v=12',
   './config.js',
@@ -138,6 +138,13 @@ const REVISED_AUDIO = new Set([
   'audio/parts/0306-2.mp3',
 ]);
 const AUDIO_REVISION = '2026-12-03';
+const CH6_REVISED_AUDIO = new Set([
+  'audio/dale-ch6/0138.mp3',
+  'audio/dale-ch6/0264.mp3',
+  'audio/dale-ch6/0442.mp3',
+  'audio/dale-ch6/0550.mp3',
+  'audio/parts-ch6/0550-1.mp3',
+]);
 
 const inFlightAudio = new Set();
 
@@ -301,6 +308,7 @@ self.addEventListener('fetch', (event) => {
     const mediaUrl = new URL(url.pathname, url.origin);
     const relativePath = mediaUrl.href.slice(self.registration.scope.length);
     if (REVISED_AUDIO.has(relativePath)) mediaUrl.searchParams.set('rev', AUDIO_REVISION);
+    if (CH6_REVISED_AUDIO.has(relativePath)) mediaUrl.searchParams.set('rev', '2026-12-23');
     event.respondWith(handleAudioRequest(event, mediaUrl.href));
     return;
   }
