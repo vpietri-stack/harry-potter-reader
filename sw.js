@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'hp-reader-shell-v17-ch6-audio-aligned';
+const SHELL_CACHE = 'hp-reader-shell-v18-ch7-private';
 const AUDIO_CACHE = 'hp-reader-audio-v1';
 const RUNTIME_CACHE = 'hp-reader-runtime-v1';
 const ACTIVE_CACHES = new Set([SHELL_CACHE, AUDIO_CACHE, RUNTIME_CACHE]);
@@ -19,7 +19,9 @@ const SHELL_ASSETS = [
   './sentence-parts5.js?v=1',
   './chapter6.js?v=2',
   './sentence-parts6.js?v=2',
-  './reader.js?v=15',
+  './chapter7.js?v=1',
+  './sentence-parts7.js?v=1',
+  './reader.js?v=16',
   './notes_speech.js?v=12',
   './config.js',
   './config.js?v=2026-11-02c',

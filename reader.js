@@ -81,6 +81,16 @@
       partsDir: 'audio/parts-ch6/',
       bookmarkKey: 'harry-potter-reader:chapter-6:last-sentence',
     },
+    7: {
+      id: 7,
+      titleEn: 'The Sorting Hat',
+      titleZh: '第七章 · 分院帽',
+      ariaLabel: '第七章：分院帽',
+      data: () => window.chapter7 || [],
+      parts: () => window.sentenceParts7 || {},
+      partsDir: 'audio/parts-ch7/',
+      bookmarkKey: 'harry-potter-reader:chapter-7:last-sentence',
+    },
   };
 
   let currentChapter = CHAPTERS[1];
