@@ -111,6 +111,16 @@
       partsDir: 'audio/parts-ch9/',
       bookmarkKey: 'harry-potter-reader:chapter-9:last-sentence',
     },
+    10: {
+      id: 10,
+      titleEn: 'Halloween',
+      titleZh: '第十章 · 万圣节',
+      ariaLabel: '第十章：万圣节',
+      data: () => window.chapter10 || [],
+      parts: () => window.sentenceParts10 || {},
+      partsDir: 'audio/parts-ch10/',
+      bookmarkKey: 'harry-potter-reader:chapter-10:last-sentence',
+    },
   };
 
   let currentChapter = CHAPTERS[1];
