@@ -101,6 +101,16 @@
       partsDir: 'audio/parts-ch8/',
       bookmarkKey: 'harry-potter-reader:chapter-8:last-sentence',
     },
+    9: {
+      id: 9,
+      titleEn: 'The Midnight Duel',
+      titleZh: '第九章 · 午夜决斗',
+      ariaLabel: '第九章：午夜决斗',
+      data: () => window.chapter9 || [],
+      parts: () => window.sentenceParts9 || {},
+      partsDir: 'audio/parts-ch9/',
+      bookmarkKey: 'harry-potter-reader:chapter-9:last-sentence',
+    },
   };
 
   let currentChapter = CHAPTERS[1];
