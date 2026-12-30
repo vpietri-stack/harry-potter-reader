@@ -91,6 +91,16 @@
       partsDir: 'audio/parts-ch7/',
       bookmarkKey: 'harry-potter-reader:chapter-7:last-sentence',
     },
+    8: {
+      id: 8,
+      titleEn: 'The Potions Master',
+      titleZh: '第八章 · 魔药课老师',
+      ariaLabel: '第八章：魔药课老师',
+      data: () => window.chapter8 || [],
+      parts: () => window.sentenceParts8 || {},
+      partsDir: 'audio/parts-ch8/',
+      bookmarkKey: 'harry-potter-reader:chapter-8:last-sentence',
+    },
   };
 
   let currentChapter = CHAPTERS[1];

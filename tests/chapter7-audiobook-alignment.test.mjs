@@ -55,6 +55,8 @@ test('Chapter 7: local tab, data and service worker revisions coexist with chapt
  const html=read('index.html'),sw=read('sw.js'),reader=read('reader.js');
  for(const name of ['chapter7.js','sentence-parts7.js'])assert.ok(html.includes(name+'?v=1')&&sw.includes(name+'?v=1'));
  assert.ok(html.includes('data-chapter="7"')&&reader.includes("chapter-7:last-sentence"));
- assert.ok(sw.includes('hp-reader-shell-v18-ch7-private')&&sw.includes('reader.js?v=16'));
+ const readerVersion=html.match(/reader\.js\?v=(\d+)/);
+ assert.ok(readerVersion&&+readerVersion[1]>=16&&sw.includes('reader.js?v='+readerVersion[1]));
+ assert.match(sw,/hp-reader-shell-v\d+-ch\d+/);
  for(let i=1;i<=6;i++)assert.ok(html.includes('data-chapter="'+i+'"'));
 });
